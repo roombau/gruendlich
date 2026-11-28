@@ -1,3 +1,7 @@
+// true, wenn die Seite in einem Rahmen (iframe) läuft
+let inFrame = false;
+try { inFrame = window.self !== window.top; } catch (e) { inFrame = true; }
+
 // Ladebildschirm: mindestens so lange zeigen, bis die Animation durch ist,
 // und nur beim ersten Besuch pro Sitzung (siehe Skript im <head>)
 const loader = document.querySelector(".loader");
@@ -60,7 +64,12 @@ if (form) {
       `Leistung: ${d.get("leistung")}\n` +
       `Wie oft: ${d.get("rhythmus")}\n\n` +
       `${d.get("nachricht") || ""}`;
-    window.location.href = `mailto:${form.dataset.mail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const link = document.createElement("a");
+    link.href = `mailto:${form.dataset.mail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    if (inFrame) link.target = "_blank";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
   });
 }
 
@@ -179,4 +188,11 @@ if (wipe) {
     lastWidth = wipe.clientWidth;
     paintDust();
   });
+}
+
+// Wird die Seite in einem Rahmen angezeigt (z. B. auf einer Testplattform),
+// sollen Anruf- und Mail-Links ausserhalb davon aufgehen. Auf der echten Website
+// passiert hier nichts: dort öffnen sie direkt Telefon bzw. Mail-App.
+if (inFrame) {
+  document.querySelectorAll('a[href^="tel:"], a[href^="mailto:"]').forEach((a) => (a.target = "_blank"));
 }

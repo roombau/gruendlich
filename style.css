@@ -669,3 +669,5 @@ html.loading { overflow: hidden; }
   .loader { transition: opacity .4s; }
   .loader.out { clip-path: inset(0 0 0 0); opacity: 0; }
 }
+.qbtn.phone .ic { background: var(--ink); }
+.legal a { color: var(--ink); }
