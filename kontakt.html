@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – gruendlich.</title>
+  <meta name="description" content="Offerte anfragen für Grundreinigung, Endreinigung, Büroreinigung oder Unterstützung für Senioren. gruendlich., Gartenstrasse 15, 4313 Möhlin.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=Poppins:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="index.html" class="logo" aria-label="gruendlich. Startseite"><span class="l-g">gruen</span><span class="l-b"><i class="l-cross" aria-hidden="true"></i>dlich</span><span class="l-r">.</span></a>
+    <button class="nav-toggle" aria-expanded="false">Menü</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Start</a></li>
+      <li><a href="leistungen.html">Leistungen</a></li>
+      <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap contact-grid">
+      <div class="direct">
+        <h1>Kontakt</h1>
+        <p style="font-size:1.15rem; color:var(--muted); margin:1.6rem 0 2.6rem; max-width:24em;">Sie sprechen direkt mit Selvihan Cinardere. Am schnellsten per Telefon oder WhatsApp.</p>
+
+        <small>Telefon &amp; WhatsApp</small>
+        <a href="tel:+41765576858" class="big-phone">+41 76 557 68 58</a>
+
+        <small>E-Mail</small>
+        <a href="mailto:info@gruendlich.ag" class="mail">info@gruendlich.ag</a>
+
+        <dl>
+          <dt>Adresse</dt><dd>Gartenstrasse 15<br>4313 Möhlin</dd>
+          <dt>Gebiet</dt><dd>Deutschschweiz</dd>
+          <dt>Erreichbar</dt><dd>Mo bis Fr, 8 bis 18 Uhr</dd>
+        </dl>
+      </div>
+
+      <!-- data-mail: Adresse, an die Anfragen gehen -->
+      <form id="anfrage" data-mail="info@gruendlich.ag">
+        <h2>Offerte anfragen</h2>
+        <div class="row">
+          <div><label for="name">Name *</label><input id="name" name="name" required autocomplete="name"></div>
+          <div><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="row">
+          <div><label for="email">E-Mail *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          <div><label for="ort">Ort</label><input id="ort" name="ort" autocomplete="address-level2"></div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="leistung">Worum geht es?</label>
+            <select id="leistung" name="leistung">
+              <option>Grundreinigung</option>
+              <option>Endreinigung</option>
+              <option>Büroreinigung</option>
+              <option>Unterstützung für Senioren</option>
+              <option>Etwas anderes</option>
+            </select>
+          </div>
+          <div>
+            <label for="rhythmus">Wie oft?</label>
+            <select id="rhythmus" name="rhythmus">
+              <option>Einmalig</option>
+              <option>Wöchentlich</option>
+              <option>Alle zwei Wochen</option>
+              <option>Monatlich</option>
+              <option>Weiss ich noch nicht</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="nachricht">Nachricht</label>
+          <textarea id="nachricht" name="nachricht" placeholder="z. B. 3½ Zimmer, Abgabe am 30. Juni"></textarea>
+        </div>
+        <div>
+          <button type="submit" class="btn">Absenden <span aria-hidden="true">→</span></button>
+        </div>
+        <p class="form-note">Beim Absenden öffnet sich Ihr E-Mail-Programm mit der fertigen Nachricht.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="about" id="impressum">
+    <div class="wrap legal">
+      <h2>Impressum &amp; Datenschutz</h2>
+
+      <h3>Impressum</h3>
+      <p><span class="brand"><span class="l-g">gruen</span><span class="l-b">dlich</span><span class="l-r">.</span></span><br>Selvihan Cinardere<br>Gartenstrasse 15<br>4313 Möhlin<br>
+      info@gruendlich.ag, +41 76 557 68 58</p>
+
+      <h3>Datenschutz</h3>
+      <p>Was Sie uns über das Formular oder per E-Mail schicken, verwenden wir nur, um Ihre Anfrage zu beantworten. Wir geben nichts an Dritte weiter. Diese Website verwendet keine Tracking- oder Analysewerkzeuge. Die Schriften werden von Google Fonts geladen. Auf Wunsch sagen wir Ihnen, welche Daten wir von Ihnen haben, oder löschen sie.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>© <span data-year></span> <span class="brand"><span class="l-g">gruen</span><span class="l-b">dlich</span><span class="l-r">.</span></span>, Gartenstrasse 15, 4313 Möhlin</div>
+    <div class="footer-links">
+      <a href="leistungen.html">Leistungen</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="kontakt.html#impressum">Impressum</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
