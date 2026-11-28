@@ -2,11 +2,12 @@
    Farben & Schrift – hier zentral anpassbar (z. B. ans Logo)
    ============================================================ */
 :root {
-  --paper: #f6f7f5;
+  --paper: #f1f6fb;          /* Grundfläche: sehr sanftes Hellblau */
+  --paper-2: #e8f0f8;        /* etwas tiefer, für abgesetzte Bereiche */
   --white: #ffffff;
   --ink: #16201c;
   --muted: #66706b;
-  --line: #dde1dd;
+  --line: #d6e0ea;
 
   /* Logofarben */
   --logo-green: #5dbf7c;    /* gruen */
@@ -248,7 +249,7 @@ section { padding: 120px 0; }
 
 /* Über mich */
 .about {
-  background: var(--white);
+  background: var(--paper-2);
 }
 .about-grid {
   display: grid;
@@ -584,7 +585,7 @@ html.loading { overflow: hidden; }
   z-index: 1000;
   display: grid;
   place-items: center;
-  background: var(--white);
+  background: var(--paper);
   clip-path: inset(0 0 0 0);
   transition: clip-path .9s cubic-bezier(.75, 0, .2, 1);
 }
@@ -671,3 +672,7 @@ html.loading { overflow: hidden; }
 }
 .legal a { color: var(--ink); }
 .direct .qbtn { display: inline-flex; }
+
+/* Weisser Fotohintergrund nimmt die blaue Fläche an, statt als Rechteck abzustehen */
+.about-media .photo { mix-blend-mode: multiply; border-radius: 0; }
+.wipe-clean { background: radial-gradient(circle at 50% 45%, #ffffff 0%, var(--paper) 45%, var(--soft) 100%); }
