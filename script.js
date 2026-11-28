@@ -35,6 +35,12 @@ if (toggle && links) {
     toggle.setAttribute("aria-expanded", open);
     toggle.textContent = open ? "Schliessen" : "Menü";
   });
+  // Menü schliessen, wenn ein Link auf derselben Seite angetippt wird
+  links.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
+    links.classList.remove("open");
+    toggle.setAttribute("aria-expanded", false);
+    toggle.textContent = "Menü";
+  }));
 }
 
 // Einblenden beim Scrollen

@@ -678,3 +678,6 @@ html.loading { overflow: hidden; }
 /* Weisser Fotohintergrund nimmt die blaue Fläche an, statt als Rechteck abzustehen */
 .about-media .photo { mix-blend-mode: multiply; border-radius: 0; }
 .wipe-clean { background: radial-gradient(circle at 50% 45%, var(--paper) 0%, var(--paper) 40%, var(--soft) 100%); }
+
+/* Sprungziel „Über uns“ */
+#ueber-uns { scroll-margin-top: -56px; }
