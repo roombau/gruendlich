@@ -207,7 +207,7 @@ p  { margin: 0 0 1em; }
 /* Fakten-Leiste */
 .facts {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   border-top: 1px solid var(--ink);
   margin-top: 72px;
 }
@@ -443,4 +443,134 @@ textarea { min-height: 110px; resize: vertical; }
   color: var(--accent);
   background: linear-gradient(transparent 62%, var(--soft) 62%);
   padding: 0 .1em;
+}
+
+/* ---------- WhatsApp & E-Mail ---------- */
+.quick { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.qbtn {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  padding: 6px 18px 6px 6px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: .97rem;
+  text-decoration: none;
+  transition: border-color .15s, transform .15s;
+}
+.qbtn:hover { border-color: var(--ink); transform: translateY(-1px); }
+.qbtn .ic {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  flex-shrink: 0;
+}
+.qbtn .ic svg { width: 21px; height: 21px; }
+.qbtn.wa .ic { background: #25d366; }
+.qbtn.mail .ic { background: var(--accent); }
+.qbtn.icon-only { padding: 6px; }
+.qbtn.icon-only .ic { width: 44px; height: 44px; }
+.quick.big { margin-bottom: 2.6rem; }
+.quick.big .qbtn { font-size: 1.05rem; padding-right: 22px; }
+.quick.big .qbtn .ic { width: 46px; height: 46px; }
+.hero-actions { gap: 10px; }
+.hero-actions .btn { margin-right: 6px; }
+.closing-row { align-items: center; }
+.closing-row .quick { margin-right: auto; }
+
+.wa-float {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 50;
+  width: 58px; height: 58px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .18);
+  transition: transform .2s;
+}
+.wa-float:hover { transform: scale(1.07); }
+.wa-float svg { width: 30px; height: 30px; }
+
+/* ---------- Wischfläche ---------- */
+.wipe-sec { padding-top: 0; }
+.wipe {
+  position: relative;
+  height: clamp(300px, 38vw, 440px);
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  user-select: none;
+  -webkit-user-select: none;
+}
+.wipe-clean {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  background: radial-gradient(circle at 50% 45%, #ffffff 0%, #ffffff 35%, var(--soft) 100%);
+}
+.wipe-logo { font-size: clamp(3rem, 11vw, 7.5rem); padding-top: .5em; }
+.wipe-clean p { margin: 1rem 0 0; color: var(--muted); font-size: 1.05rem; }
+.wipe canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ctext x='4' y='32' font-size='30'%3E%F0%9F%A7%BD%3C/text%3E%3C/svg%3E") 20 20, grab;
+  transition: opacity .9s ease;
+}
+.wipe.done canvas { opacity: 0; pointer-events: none; }
+.spark {
+  position: absolute;
+  font-size: 1.5rem;
+  color: var(--logo-blue);
+  opacity: 0;
+  pointer-events: none;
+}
+.spark:nth-child(odd) { color: var(--logo-green); }
+.wipe.done .spark { animation: twinkle 1.8s ease-in-out infinite; }
+@keyframes twinkle {
+  0%, 100% { opacity: 0; transform: scale(.4) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1) rotate(25deg); }
+}
+.wipe-reset {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  font: inherit;
+  font-size: .85rem;
+  padding: .45rem .9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--ink);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .4s .6s;
+}
+.wipe.done .wipe-reset { opacity: 1; pointer-events: auto; }
+@media (prefers-reduced-motion: reduce) {
+  .wipe.done .spark { animation: none; opacity: .8; }
+}
+
+@media (max-width: 900px) {
+  .facts { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .wa-float { width: 54px; height: 54px; right: 14px; bottom: 14px; }
+  .closing-row { flex-direction: column; align-items: flex-start; }
 }

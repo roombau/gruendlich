@@ -39,3 +39,120 @@ if (form) {
     window.location.href = `mailto:${form.dataset.mail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 }
+
+// Wischfläche: Staubschicht, die man mit Maus oder Finger wegwischt
+const wipe = document.querySelector(".wipe");
+if (wipe) {
+  const canvas = wipe.querySelector("canvas");
+  const ctx = canvas.getContext("2d", { willReadFrequently: true });
+  let w = 0, h = 0, dpr = 1, last = null, moves = 0, done = false;
+
+  const paintDust = () => {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = wipe.clientWidth;
+    h = wipe.clientHeight;
+    canvas.width = w * dpr;
+    canvas.height = h * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.globalCompositeOperation = "source-over";
+
+    const g = ctx.createLinearGradient(0, 0, w, h);
+    g.addColorStop(0, "#c4bdb0");
+    g.addColorStop(1, "#aaa395");
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, w, h);
+
+    // Flecken
+    for (let i = 0; i < 45; i++) {
+      const x = Math.random() * w, y = Math.random() * h, r = 20 + Math.random() * 130;
+      const rg = ctx.createRadialGradient(x, y, 0, x, y, r);
+      rg.addColorStop(0, Math.random() < 0.55 ? "rgba(105,95,80,.32)" : "rgba(235,230,220,.28)");
+      rg.addColorStop(1, "rgba(0,0,0,0)");
+      ctx.fillStyle = rg;
+      ctx.fillRect(x - r, y - r, r * 2, r * 2);
+    }
+    // Staubkörner
+    for (let i = 0; i < (w * h) / 220; i++) {
+      const s = Math.random() * 2.2;
+      ctx.fillStyle = `rgba(${70 + Math.random() * 50 | 0},${62 + Math.random() * 45 | 0},${50 + Math.random() * 35 | 0},${Math.random() * 0.55})`;
+      ctx.fillRect(Math.random() * w, Math.random() * h, s, s);
+    }
+    // „wisch mich“, wie mit dem Finger in den Staub geschrieben
+    ctx.globalCompositeOperation = "destination-out";
+    ctx.save();
+    ctx.translate(w / 2, h / 2);
+    ctx.rotate(-0.07);
+    ctx.font = `600 ${Math.min(w / 8, 72)}px "Bricolage Grotesque", sans-serif`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = "rgba(0,0,0,.3)";
+    ctx.fillText("wisch mich", 0, 0);
+    ctx.restore();
+
+    moves = 0;
+    last = null;
+  };
+
+  const clearedShare = () => {
+    const data = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+    let clear = 0, total = 0;
+    for (let i = 3; i < data.length; i += 4 * 24) {
+      total++;
+      if (data[i] < 60) clear++;
+    }
+    return clear / total;
+  };
+
+  const brush = () => Math.max(46, Math.min(w, h) * 0.17);
+
+  const wipeTo = (x, y) => {
+    ctx.globalCompositeOperation = "destination-out";
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    const from = last || { x: x - 0.1, y };
+    // weicher Rand, dann voller Kern
+    ctx.strokeStyle = "rgba(0,0,0,.35)";
+    ctx.lineWidth = brush() * 1.35;
+    ctx.beginPath(); ctx.moveTo(from.x, from.y); ctx.lineTo(x, y); ctx.stroke();
+    ctx.strokeStyle = "rgba(0,0,0,1)";
+    ctx.lineWidth = brush();
+    ctx.beginPath(); ctx.moveTo(from.x, from.y); ctx.lineTo(x, y); ctx.stroke();
+    last = { x, y };
+
+    if (++moves % 18 === 0 && clearedShare() > 0.6) {
+      done = true;
+      wipe.classList.add("done");
+    }
+  };
+
+  const pos = (e) => {
+    const r = canvas.getBoundingClientRect();
+    return [e.clientX - r.left, e.clientY - r.top];
+  };
+
+  canvas.addEventListener("pointermove", (e) => {
+    if (done) return;
+    // Maus wischt schon beim Drüberfahren, Finger/Stift beim Berühren
+    if (e.pointerType !== "mouse" && e.buttons === 0) return;
+    wipeTo(...pos(e));
+  });
+  canvas.addEventListener("pointerdown", (e) => { if (!done) { last = null; wipeTo(...pos(e)); } });
+  canvas.addEventListener("pointerleave", () => (last = null));
+  canvas.addEventListener("pointerup", () => (last = null));
+
+  wipe.querySelector(".wipe-reset").addEventListener("click", () => {
+    done = false;
+    wipe.classList.remove("done");
+    paintDust();
+  });
+
+  let lastWidth = 0;
+  window.addEventListener("resize", () => {
+    if (wipe.clientWidth !== lastWidth && !done) { lastWidth = wipe.clientWidth; paintDust(); }
+  });
+
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => {
+    lastWidth = wipe.clientWidth;
+    paintDust();
+  });
+}
