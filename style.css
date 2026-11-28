@@ -471,8 +471,10 @@ textarea { min-height: 110px; resize: vertical; }
   flex-shrink: 0;
 }
 .qbtn .ic svg { width: 22px; height: 22px; }
-/* alle drei Symbole einheitlich: weisse Linien auf dem Grün der Website */
-.qbtn .ic { background: var(--accent); }
+/* Farben der Kontaktsymbole */
+.qbtn.wa .ic { background: #25d366; }     /* WhatsApp-Originalgrün */
+.qbtn.phone .ic { background: #2b7bc4; }  /* Anrufen: Blau */
+.qbtn.mail .ic { background: var(--ink); } /* E-Mail: Schwarz */
 .qbtn.icon-only { padding: 6px; }
 .qbtn.icon-only .ic { width: 44px; height: 44px; }
 .quick.big { margin-bottom: 2.6rem; }
@@ -490,7 +492,7 @@ textarea { min-height: 110px; resize: vertical; }
   z-index: 50;
   width: 58px; height: 58px;
   border-radius: 50%;
-  background: var(--accent);
+  background: #25d366;
   color: #fff;
   display: grid;
   place-items: center;
@@ -498,7 +500,7 @@ textarea { min-height: 110px; resize: vertical; }
   transition: transform .2s;
 }
 .wa-float:hover { transform: scale(1.07); }
-.wa-float svg { width: 28px; height: 28px; }
+.wa-float svg { width: 30px; height: 30px; }
 
 /* ---------- Wischfläche ---------- */
 .wipe-sec { padding-top: 0; }
