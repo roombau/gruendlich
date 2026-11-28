@@ -1,3 +1,27 @@
+// Ladebildschirm: mindestens so lange zeigen, bis die Animation durch ist,
+// und nur beim ersten Besuch pro Sitzung (siehe Skript im <head>)
+const loader = document.querySelector(".loader");
+if (loader && document.documentElement.classList.contains("loading")) {
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const MIN = reduced ? 500 : 2100; // ms ab Seitenaufruf
+  let gone = false;
+  const hide = () => {
+    if (gone) return;
+    gone = true;
+    setTimeout(() => {
+      loader.classList.add("out");
+      document.documentElement.classList.remove("loading");
+      try { sessionStorage.setItem("gl-seen", "1"); } catch (e) {}
+      setTimeout(() => loader.remove(), 1000);
+    }, Math.max(0, MIN - performance.now()));
+  };
+  if (document.readyState === "complete") hide();
+  else window.addEventListener("load", hide, { once: true });
+  setTimeout(hide, 4500); // falls ein Bild hängt
+} else if (loader) {
+  loader.remove();
+}
+
 // Mobile Navigation
 const toggle = document.querySelector(".nav-toggle");
 const links = document.querySelector(".nav-links");
