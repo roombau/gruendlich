@@ -9,3 +9,8 @@ ErrorDocument 503 /wartung.html
   RewriteCond %{REQUEST_URI} !^/(wartung\.html|favicon\.svg)$
   RewriteRule ^ - [R=503,L]
 </IfModule>
+
+# Projektdateien nicht oeffentlich ausliefern
+<IfModule mod_alias.c>
+  RedirectMatch 404 ^/(CLAUDE\.md|\.gitignore|\.claude/.*)$
+</IfModule>
