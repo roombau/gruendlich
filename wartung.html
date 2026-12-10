@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>gruendlich. – gleich wieder da</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600&family=Instrument+Sans:wght@400;500&family=Poppins:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root { --paper:#f1f6fb; --ink:#16201c; --muted:#66706b; --line:#d6e0ea;
+            --logo-green:#5dbf7c; --logo-blue:#6fb3ea; --logo-red:#e3262f; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body { background: var(--paper); color: var(--ink);
+           font-family: "Instrument Sans", system-ui, sans-serif;
+           display: grid; place-items: center; padding: 24px; text-align: center; }
+    main { max-width: 30rem; }
+    .logo { font-family: "Poppins", sans-serif; font-weight: 500; font-size: 2.6rem;
+            letter-spacing: -0.035em; line-height: 1; display: inline-block;
+            padding-top: .55em; position: relative; }
+    .l-g { color: var(--logo-green); } .l-b { color: var(--logo-blue); } .l-r { color: var(--logo-red); }
+    .l-cross { position: absolute; left: 50%; top: .04em; transform: translateX(-50%);
+               width: .36em; height: .36em; background: var(--logo-red); border-radius: .03em; }
+    .l-cross::before, .l-cross::after { content: ""; position: absolute; background: #fff;
+               left: 50%; top: 50%; transform: translate(-50%, -50%); }
+    .l-cross::before { width: 62%; height: 20%; } .l-cross::after { width: 20%; height: 62%; }
+    h1 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 600;
+         font-size: clamp(1.6rem, 5vw, 2.1rem); letter-spacing: -0.02em; margin: 2rem 0 .6rem; }
+    p { color: var(--muted); line-height: 1.6; margin: 0 0 1.6rem; }
+    .contact { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .contact a { color: var(--ink); text-decoration: none; font-weight: 500;
+                 border: 1px solid var(--line); border-radius: 999px; padding: .7em 1.2em; }
+    .contact a:hover { border-color: var(--ink); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="logo"><span class="l-g">gruen</span><span class="l-b"><i class="l-cross"></i>dlich</span><span class="l-r">.</span></span>
+    <h1>Wir sind gleich wieder da.</h1>
+    <p>Unsere Website wird gerade überarbeitet. Erreichen können Sie uns trotzdem jederzeit.</p>
+    <div class="contact">
+      <a href="tel:+41765576858">+41 76 557 68 58</a>
+      <a href="mailto:info@gruendlich.ag">info@gruendlich.ag</a>
+    </div>
+  </main>
+</body>
+</html>

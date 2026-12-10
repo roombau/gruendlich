@@ -1,0 +1,11 @@
+# Wartungsschalter
+# Liegt die Datei offline.txt im Ordner public_html, zeigen alle Seiten
+# die Wartungsseite (wartung.html). Datei loeschen = Seite wieder online.
+ErrorDocument 503 /wartung.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{DOCUMENT_ROOT}/offline.txt -f
+  RewriteCond %{REQUEST_URI} !^/(wartung\.html|favicon\.svg)$
+  RewriteRule ^ - [R=503,L]
+</IfModule>
