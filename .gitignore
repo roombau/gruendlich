@@ -2,3 +2,4 @@ bilder/portrait-original.jpg
 .DS_Store
 Thumbs.db
 offline.txt
+.claude/settings.local.json
