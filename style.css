@@ -681,3 +681,26 @@ html.loading { overflow: hidden; }
 
 /* Sprungziel „Über uns“ */
 #ueber-uns { scroll-margin-top: -56px; }
+
+/* Schweizerkreuz über „dlich“ auch beim Firmennamen im Text */
+.brand .l-b { position: relative; }
+.brand .l-cross {
+  position: absolute;
+  left: 50%;
+  top: -.3em;
+  transform: translateX(-50%);
+  width: .36em;
+  height: .36em;
+  background: var(--logo-red);
+  border-radius: .03em;
+}
+.brand .l-cross::before,
+.brand .l-cross::after {
+  content: "";
+  position: absolute;
+  background: #fff;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+}
+.brand .l-cross::before { width: 62%; height: 20%; }
+.brand .l-cross::after  { width: 20%; height: 62%; }
