@@ -19,7 +19,7 @@
   --soft: #e5f1fb;          /* helles Blau für Flächen */
 
   --logo: "Poppins", system-ui, sans-serif;
-  --head: "Bricolage Grotesque", system-ui, sans-serif;
+  --head: "Poppins", system-ui, sans-serif;  /* Titel: gleiche Schrift wie das Logo */
   --body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --max: 1200px;
@@ -45,7 +45,7 @@ a { color: inherit; }
 h1, h2, h3 {
   font-family: var(--head);
   font-weight: 600;
-  line-height: 1.02;
+  line-height: 1.1;
   letter-spacing: -0.035em;
   margin: 0;
 }

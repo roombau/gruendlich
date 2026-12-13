@@ -121,7 +121,7 @@ if (wipe) {
     ctx.save();
     ctx.translate(w / 2, h / 2);
     ctx.rotate(-0.07);
-    ctx.font = `600 ${Math.min(w / 8, 72)}px "Bricolage Grotesque", sans-serif`;
+    ctx.font = `600 ${Math.min(w / 8, 72)}px "Poppins", sans-serif`;
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     ctx.fillStyle = "rgba(0,0,0,.3)";

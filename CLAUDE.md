@@ -42,7 +42,7 @@ Reines HTML/CSS/JS, kein Build-Schritt.
   `<span class="brand"><span class="l-g">gruen</span><span class="l-b">dlich</span><span class="l-r">.</span></span>`
 - Logo: „gruen“ mintgrün, „dlich“ hellblau, „.“ rot, kleines Schweizerkreuz mittig darüber (CSS, `.l-cross`).
 - Kontaktbuttons: WhatsApp grün (Originallogo), Anrufen blau, E-Mail schwarz.
-- Schriften: Bricolage Grotesque (Titel), Instrument Sans (Text), Poppins (Logo).
+- Schriften: Poppins (Logo und Titel), Instrument Sans (Text).
 - Kontakt: +41 76 557 68 58, info@gruendlich.ag, Gartenstrasse 15, 4313 Möhlin. Bezahlung auf Rechnung, 30 Tage.
 
 ## Wartungsschalter
