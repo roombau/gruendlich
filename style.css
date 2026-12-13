@@ -208,7 +208,7 @@ p  { margin: 0 0 1em; }
 /* Fakten-Leiste */
 .facts {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   border-top: 1px solid var(--ink);
   margin-top: 72px;
 }
@@ -571,7 +571,8 @@ textarea { min-height: 110px; resize: vertical; }
 }
 
 @media (max-width: 900px) {
-  .facts { grid-template-columns: 1fr 1fr; }
+  .facts { grid-template-columns: 1fr; }
+  .facts div { padding: 14px 0; border-bottom: 1px solid var(--line); }
 }
 @media (max-width: 640px) {
   .wa-float { width: 54px; height: 54px; right: 14px; bottom: 14px; }
