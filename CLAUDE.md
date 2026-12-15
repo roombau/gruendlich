@@ -40,7 +40,7 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 - Hintergrund überall sanftes Hellblau (`--paper`), keine weissen Flächen.
 - Firmenname im Text immer in Logofarben:
   `<span class="brand"><span class="l-g">gruen</span><span class="l-b">dlich</span><span class="l-r">.</span></span>`
-- Logo: „gruen“ mintgrün, „dlich“ hellblau, „.“ rot, kleines Schweizerkreuz mittig darüber (CSS, `.l-cross`).
+- Logo (Vorlage: Logo-Bild von Selvihan, Dezember 2026): Poppins 600, Buchstabenabstand -0.05em. „gruen“ grün `#31c96f`, „dlich“ hellblau `#7fc0f5`, kleiner runder Punkt rot `#f80302`. Rotes Schweizerkreuz (CSS, `.l-cross` in `.l-d`) über dem „d“, leicht nach rechts zum Strich hin. Diese Werte nicht ändern, ausser die Person wünscht es.
 - Kontaktbuttons: WhatsApp grün (Originallogo), Anrufen blau, E-Mail schwarz.
 - Schriften: Poppins (Logo und Titel), Instrument Sans (Text).
 - Kontakt: +41 76 557 68 58, info@gruendlich.ag, Gartenstrasse 15, 4313 Möhlin. Bezahlung auf Rechnung, 30 Tage.

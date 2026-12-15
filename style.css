@@ -10,9 +10,9 @@
   --line: #d6e0ea;
 
   /* Logofarben */
-  --logo-green: #5dbf7c;    /* gruen */
-  --logo-blue: #6fb3ea;     /* dlich */
-  --logo-red: #e3262f;      /* Punkt & Kreuz */
+  --logo-green: #31c96f;    /* gruen */
+  --logo-blue: #7fc0f5;     /* dlich */
+  --logo-red: #f80302;      /* Punkt & Kreuz */
 
   /* Website-Farben, aus dem Logo abgeleitet */
   --accent: #1f7a4d;        /* dunkleres Grün für Buttons & Links (gut lesbar) */
@@ -77,9 +77,9 @@ p  { margin: 0 0 1em; }
 /* Logo „gruendlich.“ – als Schrift nachgebaut, bleibt überall scharf */
 .logo {
   font-family: var(--logo);
-  font-weight: 500;
+  font-weight: 600;
   font-size: 1.75rem;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.05em;
   line-height: 1;
   text-decoration: none;
   display: inline-block;
@@ -89,29 +89,30 @@ p  { margin: 0 0 1em; }
 }
 .logo .l-g { color: var(--logo-green); }
 .logo .l-b { color: var(--logo-blue); }
+.logo .l-r, .brand .l-r { font-size: .63em; margin-left: .035em; letter-spacing: 0; }  /* kleiner runder Punkt wie im Logo */
 .logo .l-r { color: var(--logo-red); }
-/* Kreuz genau über dem „d“ */
+/* Schweizerkreuz genau wie im Logo: über dem „d“, leicht nach rechts zum Strich hin */
 .l-d { position: relative; }
-.logo .l-cross {
+.l-cross {
   position: absolute;
-  left: 50%;
-  top: -.31em;
+  left: .458em;
+  top: -.205em;
   transform: translateX(-50%);
-  width: .36em;
-  height: .36em;
+  width: .415em;
+  height: .415em;
   background: var(--logo-red);
-  border-radius: .03em;
+  border-radius: .034em;
 }
-.logo .l-cross::before,
-.logo .l-cross::after {
+.l-cross::before,
+.l-cross::after {
   content: "";
   position: absolute;
   background: #fff;
   left: 50%; top: 50%;
   transform: translate(-50%, -50%);
 }
-.logo .l-cross::before { width: 62%; height: 20%; }
-.logo .l-cross::after  { width: 20%; height: 62%; }
+.l-cross::before { width: 73%; height: 22%; }
+.l-cross::after  { width: 22%; height: 73%; }
 .site-footer .logo { font-size: 1.35rem; }
 
 .nav-links {
@@ -426,7 +427,7 @@ textarea { min-height: 110px; resize: vertical; }
 .about .role { color: var(--muted); font-size: 1rem; margin: -.8rem 0 1.6rem; }
 
 /* Firmenname im Text in Logofarben */
-.brand { font-family: var(--logo); font-weight: 500; letter-spacing: -0.02em; white-space: nowrap; }
+.brand { font-family: var(--logo); font-weight: 600; letter-spacing: -0.05em; white-space: nowrap; }
 .brand .l-g { color: var(--logo-green); }
 .brand .l-b { color: var(--logo-blue); }
 .brand .l-r { color: var(--logo-red); }
@@ -608,7 +609,7 @@ html.loading { overflow: hidden; }
 .loader.out::after { opacity: 1; }
 .loader-inner { text-align: center; }
 
-.loader-logo { font-size: clamp(2.8rem, 10vw, 5.8rem); overflow: hidden; padding-bottom: .22em; }
+.loader-logo { font-size: clamp(2.8rem, 10vw, 5.8rem); overflow: hidden; padding-bottom: .22em; padding-right: .05em; }
 .loader-logo .l-g,
 .loader-logo .l-b,
 .loader-logo .l-r {
@@ -685,24 +686,3 @@ html.loading { overflow: hidden; }
 /* Sprungziel „Über uns“ */
 #ueber-uns { scroll-margin-top: -56px; }
 
-/* Schweizerkreuz über dem „d“ auch beim Firmennamen im Text */
-.brand .l-cross {
-  position: absolute;
-  left: 50%;
-  top: -.31em;
-  transform: translateX(-50%);
-  width: .36em;
-  height: .36em;
-  background: var(--logo-red);
-  border-radius: .03em;
-}
-.brand .l-cross::before,
-.brand .l-cross::after {
-  content: "";
-  position: absolute;
-  background: #fff;
-  left: 50%; top: 50%;
-  transform: translate(-50%, -50%);
-}
-.brand .l-cross::before { width: 62%; height: 20%; }
-.brand .l-cross::after  { width: 20%; height: 62%; }

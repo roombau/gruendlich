@@ -11,22 +11,22 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
   <style>
     :root { --paper:#f1f6fb; --ink:#16201c; --muted:#66706b; --line:#d6e0ea;
-            --logo-green:#5dbf7c; --logo-blue:#6fb3ea; --logo-red:#e3262f; }
+            --logo-green:#31c96f; --logo-blue:#7fc0f5; --logo-red:#f80302; }
     * { box-sizing: border-box; }
     html, body { margin: 0; height: 100%; }
     body { background: var(--paper); color: var(--ink);
            font-family: "Instrument Sans", system-ui, sans-serif;
            display: grid; place-items: center; padding: 24px; text-align: center; }
     main { max-width: 30rem; }
-    .logo { font-family: "Poppins", sans-serif; font-weight: 500; font-size: 2.6rem;
-            letter-spacing: -0.035em; line-height: 1; display: inline-block;
+    .logo { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 2.6rem;
+            letter-spacing: -0.05em; line-height: 1; display: inline-block;
             padding-top: .55em; position: relative; }
-    .l-g { color: var(--logo-green); } .l-b { color: var(--logo-blue); } .l-r { color: var(--logo-red); }
-    .l-d { position: relative; } .l-cross { position: absolute; left: 50%; top: -.31em; transform: translateX(-50%);
-               width: .36em; height: .36em; background: var(--logo-red); border-radius: .03em; }
+    .l-g { color: var(--logo-green); } .l-b { color: var(--logo-blue); } .l-r { color: var(--logo-red); font-size: .63em; margin-left: .035em; letter-spacing: 0; }
+    .l-d { position: relative; } .l-cross { position: absolute; left: .458em; top: -.205em; transform: translateX(-50%);
+               width: .415em; height: .415em; background: var(--logo-red); border-radius: .034em; }
     .l-cross::before, .l-cross::after { content: ""; position: absolute; background: #fff;
                left: 50%; top: 50%; transform: translate(-50%, -50%); }
-    .l-cross::before { width: 62%; height: 20%; } .l-cross::after { width: 20%; height: 62%; }
+    .l-cross::before { width: 73%; height: 22%; } .l-cross::after { width: 22%; height: 73%; }
     h1 { font-family: "Poppins", sans-serif; font-weight: 600;
          font-size: clamp(1.6rem, 5vw, 2.1rem); letter-spacing: -0.02em; margin: 2rem 0 .6rem; }
     p { color: var(--muted); line-height: 1.6; margin: 0 0 1.6rem; }
