@@ -22,7 +22,7 @@
             letter-spacing: -0.035em; line-height: 1; display: inline-block;
             padding-top: .55em; position: relative; }
     .l-g { color: var(--logo-green); } .l-b { color: var(--logo-blue); } .l-r { color: var(--logo-red); }
-    .l-cross { position: absolute; left: 50%; top: .04em; transform: translateX(-50%);
+    .l-d { position: relative; } .l-cross { position: absolute; left: 50%; top: -.31em; transform: translateX(-50%);
                width: .36em; height: .36em; background: var(--logo-red); border-radius: .03em; }
     .l-cross::before, .l-cross::after { content: ""; position: absolute; background: #fff;
                left: 50%; top: 50%; transform: translate(-50%, -50%); }
@@ -38,7 +38,7 @@
 </head>
 <body>
   <main>
-    <span class="logo"><span class="l-g">gruen</span><span class="l-b"><i class="l-cross"></i>dlich</span><span class="l-r">.</span></span>
+    <span class="logo"><span class="l-g">gruen</span><span class="l-b"><span class="l-d"><i class="l-cross"></i>d</span>lich</span><span class="l-r">.</span></span>
     <h1>Wir sind gleich wieder da.</h1>
     <p>Unsere Website wird gerade überarbeitet. Erreichen können Sie uns trotzdem jederzeit.</p>
     <div class="contact">

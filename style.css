@@ -90,10 +90,12 @@ p  { margin: 0 0 1em; }
 .logo .l-g { color: var(--logo-green); }
 .logo .l-b { color: var(--logo-blue); }
 .logo .l-r { color: var(--logo-red); }
+/* Kreuz genau über dem „d“ */
+.l-d { position: relative; }
 .logo .l-cross {
   position: absolute;
   left: 50%;
-  top: .04em;
+  top: -.31em;
   transform: translateX(-50%);
   width: .36em;
   height: .36em;
@@ -683,12 +685,11 @@ html.loading { overflow: hidden; }
 /* Sprungziel „Über uns“ */
 #ueber-uns { scroll-margin-top: -56px; }
 
-/* Schweizerkreuz über „dlich“ auch beim Firmennamen im Text */
-.brand .l-b { position: relative; }
+/* Schweizerkreuz über dem „d“ auch beim Firmennamen im Text */
 .brand .l-cross {
   position: absolute;
   left: 50%;
-  top: -.3em;
+  top: -.31em;
   transform: translateX(-50%);
   width: .36em;
   height: .36em;
