@@ -196,6 +196,7 @@ p  { margin: 0 0 1em; }
 /* ---------- Start: Hero ---------- */
 .hero { padding: 40px 0 0; }
 .hero h1 { max-width: 11ch; }
+.hero h1.logo-blue { color: var(--logo-blue); }  /* Titel im Hellblau vom Logo */
 .hero-bottom {
   display: grid;
   grid-template-columns: 1fr 1.35fr;
