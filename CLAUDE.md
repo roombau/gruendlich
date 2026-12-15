@@ -36,7 +36,7 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 ## Stil und Inhalt
 
 - Firmenstimme „wir“, nicht „ich“. Persönliches nur im Portrait-Bereich (Selvihan Cinardere, Gründerin).
-- Betonen: Kundinnen und Kunden haben **eine** Ansprechperson.
+- Kundinnen und Kunden haben **eine** Ansprechperson (steht im Abschnitt «Über uns»). Auf der Startseite oben keinen eigenen Satz dazu, das hat Selvihan entfernen lassen.
 - Hintergrund überall sanftes Hellblau (`--paper`), keine weissen Flächen.
 - Firmenname im Text immer in Logofarben:
   `<span class="brand"><span class="l-g">gruen</span><span class="l-b">dlich</span><span class="l-r">.</span></span>`
