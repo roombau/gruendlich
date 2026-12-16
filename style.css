@@ -224,7 +224,7 @@ p  { margin: 0 0 1em; }
 }
 @media (max-width: 700px) {
 }
-.hero h1 { font-size: clamp(2.3rem, 4.2vw, 3.9rem); font-family: var(--head); font-weight: 500; letter-spacing: -0.035em; line-height: 1.08; }  /* Titel in Logo-Schrift, kräftiger (Variante A, Wunsch Selvihan) */
+.hero h1 { font-size: clamp(2.3rem, 4.2vw, 3.9rem); font-family: var(--head); font-weight: 600; letter-spacing: -0.04em; line-height: 1.05; }  /* Titel gross und markant: das Erste, was man sieht (Wunsch Selvihan) */
 .hero h1 .nw { white-space: nowrap; }
 .hero h1 em { font-style: normal; color: var(--accent); white-space: nowrap; }  /* «in guten Händen.» bleibt zusammen auf einer Zeile */
 .hero-bottom {
@@ -767,11 +767,13 @@ html.loading { overflow: hidden; }
 /* Startbereich am Laptop: links der Titel, rechts (durch eine feine Linie getrennt) Leistungen und Knöpfe, beide Seiten mittig auf gleicher Höhe. Am Handy bleibt alles untereinander. */
 @media (min-width: 901px) {
   .hero { padding-top: 72px; padding-bottom: 96px; }
-  .hero .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: clamp(40px, 5vw, 72px); align-items: center; }
-  .hero h1 { font-size: clamp(2.4rem, 3.9vw, 3.4rem); }
-  .hero-side { border-left: 1.5px solid #c9d7e3; padding: 6px 0 6px clamp(28px, 3vw, 44px); max-width: 32rem; }
-  .hero-services { margin: 0; font-size: 1.12rem; line-height: 1.6; color: var(--muted); text-wrap: balance; }
-  .hero-bottom { margin-top: 1.4rem; }
+  .hero .wrap { display: grid; grid-template-columns: auto minmax(300px, 1fr); column-gap: clamp(36px, 4.5vw, 64px); align-items: center; }
+  .hero h1 { font-size: clamp(2.8rem, 5vw, 4.2rem); }
+  .hero-side { border-left: 1.5px solid #c9d7e3; padding: 6px 0 6px clamp(28px, 3vw, 44px); max-width: 21rem; }
+  .hero-services { margin: 0; font-size: 1rem; line-height: 1.6; color: var(--muted); text-wrap: balance; }
+  .hero-bottom { margin-top: 1.2rem; }
+  .hero .btn { padding: 12px 20px; font-size: .95rem; }  /* rechts kleiner, damit der Titel wirkt */
+  .hero .qbtn.icon-only .ic { width: 38px; height: 38px; }
   .hero-text { max-width: none; }
-  .hero-actions { margin-top: 0; }
+  .hero-actions { margin-top: 0; flex-wrap: nowrap; }
 }
