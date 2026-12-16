@@ -137,15 +137,29 @@ p  { margin: 0 0 1em; }
 .nav-links a:hover::after,
 .nav-links a[aria-current="page"]::after { transform: scaleX(1); }
 
-.nav-toggle {
+.nav-toggle {  /* Handy: «Menü» als grüner Knopf mit Strich-Symbol, auf Höhe der Logo-Schrift */
   display: none;
-  background: none;
+  align-items: center;
+  gap: 9px;
+  transform: translateY(8px);  /* Mitte des Knopfs auf Höhe der Buchstaben (das Kreuz macht das Logo oben höher) */
+  background: var(--accent);
   border: 0;
+  border-radius: 999px;
   font: inherit;
+  font-size: .98rem;
   font-weight: 600;
+  letter-spacing: .01em;
   cursor: pointer;
-  padding: 6px 0;
-  color: var(--ink);
+  padding: 8px 15px 8px 13px;
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(31, 122, 77, .22);
+}
+.nav-toggle::before {  /* drei Striche, beim Öffnen ein X */
+  content: ""; width: 16px; height: 12px; flex: none;
+  background: linear-gradient(#fff, #fff) 0 0 / 100% 2px no-repeat, linear-gradient(#fff, #fff) 0 50% / 100% 2px no-repeat, linear-gradient(#fff, #fff) 0 100% / 100% 2px no-repeat;
+}
+.nav-toggle[aria-expanded="true"]::before {
+  background: linear-gradient(45deg, transparent 44%, #fff 44%, #fff 56%, transparent 56%), linear-gradient(-45deg, transparent 44%, #fff 44%, #fff 56%, transparent 56%);
 }
 
 /* ---------- Buttons & Links ---------- */
@@ -449,7 +463,7 @@ textarea { min-height: 110px; resize: vertical; }
 @media (max-width: 640px) {
   body { font-size: 16px; }
   .wrap { padding-left: 16px; padding-right: 16px; }
-  .nav-toggle { display: block; }
+  .nav-toggle { display: inline-flex; }
   .nav-links {
     display: none;
     position: absolute;
