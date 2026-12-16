@@ -194,7 +194,19 @@ p  { margin: 0 0 1em; }
 }
 
 /* ---------- Start: Hero ---------- */
-.hero { padding: 40px 0 0; }
+.hero { padding: 40px 0 0; position: relative; isolation: isolate; }
+/* Hintergrundfoto: nur blass, damit der Text im Vordergrund bleibt */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("bilder/hintergrund.jpg") center 45% / cover no-repeat;
+  opacity: .17;
+  filter: saturate(.7) blur(1.5px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
+          mask-image: linear-gradient(to bottom, #000 55%, transparent);
+}
 .hero h1 { max-width: 11ch; }
 .hero h1.logo-blue { color: var(--logo-blue); }  /* Titel im Hellblau vom Logo */
 .hero-bottom {
