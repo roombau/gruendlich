@@ -37,7 +37,7 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 
 - Firmenstimme „wir“, nicht „ich“. Persönliches nur im Portrait-Bereich (Selvihan Cinardere, Gründerin).
 - Kundinnen und Kunden haben **eine** Ansprechperson (steht im Abschnitt «Über uns»). Auf der Startseite oben keinen eigenen Satz dazu, das hat Selvihan entfernen lassen.
-- Hintergrund überall sanftes Hellblau (`--paper`), keine weissen Flächen.
+- Hintergrund überall Hellblau (`--paper` `#dcebf8`), keine weissen Flächen. Balken hinter Logo und Menü etwas kräftiger (`--bar` `#c6def4`), schmal.
 - Firmenname im Text immer in Logofarben:
   `<span class="brand"><span class="l-g">gruen</span><span class="l-b">dlich</span><span class="l-r">.</span></span>`
 - Logo (Vorlage: Logo-Bild von Selvihan, Dezember 2026): Poppins 600, Buchstabenabstand -0.05em. „gruen“ grün `#31c96f`, „dlich“ hellblau `#7fc0f5`, kleiner runder Punkt rot `#f80302`. Rotes Schweizerkreuz (CSS, `.l-cross` in `.l-d`) über dem „d“, leicht nach rechts zum Strich hin. Diese Werte nicht ändern, ausser die Person wünscht es.
