@@ -25,13 +25,13 @@ Damit die Seite im Browser-Pane ansehen, bevor gepusht wird.
 
 Reines HTML/CSS/JS, kein Build-Schritt.
 
-- `index.html` – Startseite: Hero (Foto rechts = `bilder/haushalt.jpg`, helles Wohnzimmer am Rhein; `bilder/hintergrund.jpg` mit Frau und Mopp ist das frühere Foto, aktuell nicht verwendet; links Titel, Text (wenig Text, Selvihan wollte den Startbereich ruhig und gut lesbar), rundes Foto «Selvihan Cinardere, Ihre persönliche Ansprechperson» mit Telefonnummer, Knöpfe nur «Offerte anfragen» und Telefon (WhatsApp nur als schwebender Knopf unten rechts); alles soll auf dem Handy ohne Scrollen sichtbar sein), Vertrauensleiste `.trust` mit vier Punkten (Gründlich und zuverlässig; Im Handelsregister eingetragen; Haftpflichtversichert; Ihre Zufriedenheit zählt), Leistungsliste, Über uns (`#ueber-uns`, Portrait Selvihan Cinardere), Abschluss
+- `index.html` – Startseite: Hero (rechts grosses Portrait `bilder/portrait.jpg` mit runden Ecken, nur ab Tablet-Breite; auf dem Handy stattdessen das kleine runde Foto neben dem Namen; links Titel, Text (wenig Text, Selvihan wollte den Startbereich ruhig und gut lesbar), rundes Foto «Selvihan Cinardere, Ihre persönliche Ansprechperson» mit Telefonnummer, Knöpfe nur «Offerte anfragen» und Telefon (WhatsApp nur als schwebender Knopf unten rechts); alles soll auf dem Handy ohne Scrollen sichtbar sein), Vertrauensleiste `.trust` mit vier Punkten (Gründlich und zuverlässig; Im Handelsregister eingetragen; Haftpflichtversichert; Ihre Zufriedenheit zählt), Leistungsliste, Über uns (`#ueber-uns`, Foto `bilder/hintergrund.jpg`: Selvihan bei der Arbeit, damit das Portrait nicht doppelt vorkommt), Abschluss
 - `leistungen.html` – Leistungen in dieser Reihenfolge (Wunsch Selvihan): `#haushalt`, `#buero`, `#praxis`, `#end` (End-/Umzugsreinigung mit Entsorgung), `#senioren`, `#grund`; oben Sprungleiste `.jump`, pro Leistung Häkchen-Liste `.chk` und Link «Offerte anfragen» (`kontakt.html?leistung=…` wählt die Leistung im Formular vor, siehe `script.js`); danach FAQ. SRK nicht namentlich nennen, nur «ausgebildet».
 - `kontakt.html` – Kontaktbuttons, Formular (öffnet Mailprogramm an info@gruendlich.ag)
 - `impressum.html` – Impressum und Datenschutz, eigener Menüpunkt «Impressum» (Menü und Fusszeile auf allen Seiten verlinken hierher)
 - `style.css` – alle Styles, Farben als CSS-Variablen in `:root`
 - `script.js` – Ladebildschirm, Menü, Einblend-Animationen, Formular (Code für die Wischfläche ist noch drin, die Wischfläche selbst wurde im Dezember 2026 entfernt)
-- `bilder/` – Bilder (`portrait.jpg` hat einen grauen Hintergrund und wird per `mix-blend-mode: multiply` eingeblendet)
+- `bilder/` – Bilder (`portrait.jpg` = Portrait im Startbereich, `hintergrund.jpg` = Selvihan bei der Arbeit bei «Über uns», Kreuz auf dem Shirt ist korrigiert; `haushalt.jpg`, `buero.jpg`, `praxis.jpg`, `endreinigung.jpg` für die Leistungen; `selvihan-rund.jpg` kleines rundes Foto)
 - `wartung.html` + `.htaccess` – Wartungsschalter (siehe unten)
 
 ## Stil und Inhalt
