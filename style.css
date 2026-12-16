@@ -353,17 +353,8 @@ section { padding: 120px 0; }
 .service { scroll-margin-top: 16px; }
 .service .media { grid-column: 2 / -1; aspect-ratio: 21 / 8; margin-top: 12px; }
 .service .media .ph { min-height: 0; }
-/* Leistungen: Fotos öffnen sich beim Scrollen wie ein Vorhang von unten nach oben und zoomen sanft heran */
+/* Leistungen: Fotos sind einfach da, ohne eigene Animation (Vorhang-Effekt hat geruckelt, Wunsch Selvihan Dez. 2026) */
 .service .media { overflow: hidden; border-radius: 6px; }
-.service .media .photo {
-  clip-path: inset(100% 0 0 0);
-  transform: scale(1.15);
-  transition: clip-path 1.2s cubic-bezier(.77, 0, .18, 1) .25s, transform 1.8s cubic-bezier(.2, .7, .2, 1) .25s;
-}
-.service.visible .media .photo { clip-path: inset(0 0 0 0); transform: scale(1); }
-@media (prefers-reduced-motion: reduce) {
-  .service .media .photo { clip-path: none; transform: none; transition: none; }
-}
 
 /* FAQ */
 .faq { max-width: 860px; }
