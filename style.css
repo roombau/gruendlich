@@ -249,6 +249,21 @@ section { padding: 120px 0; }
 }
 .sec-title p { color: var(--muted); max-width: 28em; margin: 0; }
 
+/* So funktioniert's (Start): drei Schritte */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; counter-reset: none; }
+.steps li { position: relative; background: var(--paper-2); border-radius: 18px; padding: 30px 28px 32px; }
+.steps li:not(:last-child)::after {           /* kleiner Pfeil zum nächsten Schritt */
+  content: "→"; position: absolute; right: -19px; top: 44px; color: var(--accent); font-size: 1.3rem; z-index: 1;
+}
+.step-ic { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; background: #e3f7ea; color: var(--accent); }
+.step-no { display: block; margin-top: 18px; color: var(--muted); font-size: .88rem; }
+.steps h3 { margin: 4px 0 0; font-size: 1.35rem; }
+.steps p { margin: 10px 0 0; font-size: 1rem; }
+@media (max-width: 800px) {
+  .steps { grid-template-columns: 1fr; gap: 16px; }
+  .steps li:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -17px; transform: translateX(-50%); }
+}
+
 /* Leistungs-Liste (Start) */
 .index { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
 .index a {
