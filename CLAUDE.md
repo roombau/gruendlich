@@ -46,7 +46,7 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 - Logo (Vorlage: Logo-Bild von Selvihan, Dezember 2026): Poppins 600, Buchstabenabstand -0.05em. „gruen“ grün `#31c96f`, „dlich“ hellblau `#7fc0f5`, kleiner runder Punkt rot `#f80302`. Rotes Schweizerkreuz (CSS, `.l-cross` in `.l-d`) über dem „d“, leicht nach rechts zum Strich hin. Diese Werte nicht ändern, ausser die Person wünscht es.
 - Kontaktbuttons: WhatsApp grün (Originallogo), Anrufen blau, E-Mail schwarz.
 - Schriften: Poppins (Logo und Titel), Instrument Sans (Text).
-- Kontakt: +41 76 557 68 58, info@gruendlich.ag, Gartenstrasse 15, 4313 Möhlin. Bezahlung auf Rechnung, 30 Tage. Erfahrung: 12 Jahre. In der Vertrauensleiste nur «12 Jahre Erfahrung» (ohne «Reinigung und Betreuung», passt sonst nicht zu ihrem Alter); Text bei «Über mich» so lassen, wie er ist (Wunsch Selvihan).
+- Kontakt: +41 76 557 68 58, info@gruendlich.ag, Gartenstrasse 15, 4313 Möhlin. Bezahlung auf Rechnung, 30 Tage. Offerte kostenlos und unverbindlich; Besichtigung vor Ort nur in der Region Möhlin kostenlos, weiter weg per Fotos oder Video-Anruf (Fahrten lohnen sich sonst nicht). Erfahrung: 12 Jahre. In der Vertrauensleiste nur «12 Jahre Erfahrung» (ohne «Reinigung und Betreuung», passt sonst nicht zu ihrem Alter); Text bei «Über mich» so lassen, wie er ist (Wunsch Selvihan).
 
 ## Wartungsschalter
 
