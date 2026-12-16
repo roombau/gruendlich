@@ -212,7 +212,10 @@ p  { margin: 0 0 1em; }
     linear-gradient(90deg, var(--paper) 0%, var(--paper) 34%, rgba(241, 246, 251, .75) 50%, rgba(241, 246, 251, 0) 72%),
     linear-gradient(to bottom, rgba(241, 246, 251, 0) 75%, var(--paper));
 }
+/* Foto reicht nach oben bis hinter Logo und Menü */
+.hero::before, .hero::after { top: -120px; }
 @media (max-width: 700px) {
+  .hero::before { background-position: 85% 30%; }  /* Handy: Wohnzimmer zeigen, damit das Shirt-Logo nicht hinter dem Logo liegt */
   .hero::after { background: linear-gradient(to bottom, rgba(241, 246, 251, .55), rgba(241, 246, 251, .92) 45%, var(--paper)); }
 }
 .hero h1 { max-width: 12ch; font-size: clamp(2.4rem, 5.4vw, 4.8rem); font-family: var(--body); font-weight: 400; letter-spacing: -0.03em; }  /* gross, aber nicht fett */
@@ -281,7 +284,6 @@ section { padding: 120px 0; }
 }
 .about-media { aspect-ratio: 4 / 5; }
 .about h2 { margin-bottom: 1.6rem; }
-.about .about-uid { font-size: .85rem; color: var(--muted); margin: .8rem 0 0; }
 .about p { font-size: 1.08rem; }
 .sign { font-family: var(--head); font-size: 1.3rem; font-weight: 500; margin-top: 2rem; }
 
