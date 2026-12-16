@@ -266,12 +266,13 @@ section { padding: 120px 0; }
 }
 .about-grid {
   display: grid;
-  grid-template-columns: minmax(0, 340px) 1fr;  /* Foto bewusst klein */
+  grid-template-columns: 1fr 1.2fr;
   gap: 80px;
   align-items: center;
 }
 .about-media { aspect-ratio: 4 / 5; }
 .about h2 { margin-bottom: 1.6rem; }
+.about .about-uid { font-size: .85rem; color: var(--muted); margin: .8rem 0 0; }
 .about p { font-size: 1.08rem; }
 .sign { font-family: var(--head); font-size: 1.3rem; font-weight: 500; margin-top: 2rem; }
 
@@ -405,7 +406,7 @@ textarea { min-height: 110px; resize: vertical; }
   .index .desc { grid-column: 2 / 3; grid-row: 2; }
   .service { grid-template-columns: 1fr; gap: 16px; }
   .service .media { grid-column: auto; aspect-ratio: 16 / 9; }
-  .about-media { aspect-ratio: 4 / 5; max-width: 300px; }
+  .about-media { aspect-ratio: 4 / 5; max-width: 480px; }
 }
 
 @media (max-width: 640px) {
