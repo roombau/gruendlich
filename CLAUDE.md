@@ -46,8 +46,8 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 - Firmenname im Text immer in Logofarben:
   `<span class="brand"><span class="l-g">gruen</span><span class="l-b">dlich</span><span class="l-r">.</span></span>`
 - Logo (Vorlage: Logo-Bild von Selvihan, Dezember 2026): Poppins 600, Buchstabenabstand -0.05em. „gruen“ grün `#31c96f`, „dlich“ hellblau `#7fc0f5`, kleiner runder Punkt rot `#f80302`. Rotes Schweizerkreuz (CSS, `.l-cross` in `.l-d`) über dem „d“, leicht nach rechts zum Strich hin. Diese Werte nicht ändern, ausser die Person wünscht es.
-- Kontaktbuttons: WhatsApp grün (Originallogo), Anrufen blau, E-Mail schwarz.
-- Grüntöne: Logo hat sein eigenes Grün (`--logo-green`, nicht ändern); alles andere Grüne (Knöpfe, Links, Symbole, Akzentstriche) einheitlich `--accent` `#1f7a4d`, helle Flächen davon als `rgba(31,122,77,.1)`. WhatsApp bleibt im Original-Grün. «innert 30 Tagen» ist korrektes Schweizerdeutsch, so lassen.
+- Kontaktbuttons: WhatsApp grün (Originallogo), Anrufen helleres Blau (`--call-blue`), E-Mail schwarz.
+- Grüntöne: Logo hat sein eigenes Grün (`--logo-green`, nicht ändern); alles andere Grüne (Knöpfe, Titel-Akzent, Symbole, Akzentstriche) einheitlich `--accent` `#1a9150` (frisch, nah am Logo, Variante A von Selvihan gewählt), kleine grüne Schrift `--accent-text` `#157f45` (lesbar), helle Flächen `rgba(26,145,80,.1)`. Telefon-Knopf `--call-blue` `#3a9ae0` (nah am Logo-Blau). WhatsApp bleibt im Original-Grün. «innert 30 Tagen» ist korrektes Schweizerdeutsch, so lassen.
 - Schriften: Poppins (Logo und Titel), Instrument Sans (Text).
 - Kontakt: +41 76 557 68 58, info@gruendlich.ag, Gartenstrasse 15, 4313 Möhlin. Bezahlung auf Rechnung, 30 Tage. Offerte kostenlos und unverbindlich; Besichtigung vor Ort nur in der Region Möhlin kostenlos, weiter weg per Fotos oder Video-Anruf (Fahrten lohnen sich sonst nicht). Erfahrung: 12 Jahre. In der Vertrauensleiste nur «12 Jahre Erfahrung» (ohne «Reinigung und Betreuung», passt sonst nicht zu ihrem Alter); Text bei «Über mich» so lassen, wie er ist (Wunsch Selvihan).
 

@@ -15,7 +15,9 @@
   --logo-red: #f80302;      /* Punkt & Kreuz */
 
   /* Website-Farben, aus dem Logo abgeleitet */
-  --accent: #1f7a4d;        /* dunkleres Grün für Buttons & Links (gut lesbar) */
+  --accent: #1a9150;        /* Haupt-Grün für Knöpfe, Titel-Akzent und Symbole: frisch, nah am Logo-Grün (Variante A) */
+  --accent-text: #157f45;   /* gleiches Grün, minim dunkler für kleine Schrift (gut lesbar) */
+  --call-blue: #3a9ae0;     /* Telefon-Knopf: helleres Blau, nah am Logo-Blau */
   --soft: #e5f1fb;          /* helles Blau für Flächen */
 
   --logo: "Poppins", system-ui, sans-serif;
@@ -238,7 +240,7 @@ p  { margin: 0 0 1em; }
 .hero-text p { font-size: 1.15rem; max-width: 26em; }
 .hero-person { display: flex; align-items: center; gap: 14px; margin: 1.2rem 0 0 !important; font-size: .98rem; line-height: 1.4; }
 .hero-person img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 3px #fff; }
-.hero-person a { color: var(--accent); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.hero-person a { color: var(--accent-text); font-weight: 600; text-decoration: none; white-space: nowrap; }
 .hero-checks { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(2, max-content); gap: 8px 28px; font-size: 1rem; color: var(--ink); }
 @media (max-width: 600px) {
   .hero h1 { font-size: 2rem; }
@@ -280,7 +282,7 @@ section { padding: 120px 0; }
   .trust-list { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px 20px; padding-left: 48px; padding-right: 48px; }  /* Abstand zum Rand und zum WhatsApp-Knopf */
   .trust-list li { flex-direction: column; text-align: center; gap: 10px; font-size: .95rem; line-height: 1.35; }
 }
-.trust-ic { width: 42px; height: 42px; flex: none; border-radius: 50%; display: grid; place-items: center; background: rgba(31, 122, 77, .1); color: var(--accent); }  /* gleiches Grün wie Knöpfe, nur hell */
+.trust-ic { width: 42px; height: 42px; flex: none; border-radius: 50%; display: grid; place-items: center; background: rgba(26, 145, 80, .1); color: var(--accent); }  /* gleiches Grün wie Knöpfe, nur hell */
 @media (max-width: 900px) and (min-width: 601px) { .trust-list { grid-template-columns: 1fr; gap: 12px; } }
 @media (max-width: 600px) { .trust-list { grid-template-columns: 1fr; gap: 10px; padding: 18px 0; } .trust-ic { width: 36px; height: 36px; } .hero { padding-bottom: 40px; } }
 
@@ -353,16 +355,16 @@ section { padding: 120px 0; }
   border-top: 1.5px solid #8fa2b4;  /* Trennlinie zwischen den Leistungen: gut sichtbar, aber nicht hart */
   scroll-margin-top: 24px;
 }
-.service .no { font-size: .85rem; color: var(--accent); font-weight: 600; padding-top: .55rem; }
+.service .no { font-size: .85rem; color: var(--accent-text); font-weight: 600; padding-top: .55rem; }
 .service h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); }
-.service .meta { margin-top: .9rem; font-size: .9rem; color: var(--accent); font-weight: 600; }
+.service .meta { margin-top: .9rem; font-size: .9rem; color: var(--accent-text); font-weight: 600; }
 .service .text p { font-size: 1.05rem; }
 .service .incl { color: var(--muted); font-size: .96rem; }
 .service .incl strong { color: var(--ink); font-weight: 600; }
 .service .chk { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 6px; color: var(--ink); }
 .service .chk li { padding-left: 26px; position: relative; }
 .service .chk li::before { content: ""; position: absolute; left: 3px; top: .45em; width: 11px; height: 6px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
-.svc-cta { display: inline-flex; gap: .4rem; margin-top: 18px; color: var(--accent); font-weight: 600; text-decoration: none; border-bottom: 1.5px solid currentColor; padding-bottom: 2px; }
+.svc-cta { display: inline-flex; gap: .4rem; margin-top: 18px; color: var(--accent-text); font-weight: 600; text-decoration: none; border-bottom: 1.5px solid currentColor; padding-bottom: 2px; }
 .svc-cta:hover { gap: .7rem; }
 /* Sprungleiste oben auf «Leistungen» */
 .service { scroll-margin-top: 16px; }
@@ -542,7 +544,7 @@ textarea { min-height: 110px; resize: vertical; }
 .qbtn .ic svg { width: 22px; height: 22px; }
 /* Farben der Kontaktsymbole */
 .qbtn.wa .ic { background: #25d366; }     /* WhatsApp-Originalgrün */
-.qbtn.phone .ic { background: #2b7bc4; }  /* Anrufen: Blau */
+.qbtn.phone .ic { background: var(--call-blue); }  /* Anrufen: Blau */
 .qbtn.mail .ic { background: var(--ink); } /* E-Mail: Schwarz */
 .qbtn.icon-only { padding: 6px; }
 .qbtn.icon-only .ic { width: 44px; height: 44px; }
@@ -757,12 +759,12 @@ html.loading { overflow: hidden; }
 @media (max-width: 600px) { .hero-services { font-size: 1.02rem; } }
 
 /* Kontakt: Hinweis unter «Offerte anfragen» */
-#anfrage .form-note { margin: -.4rem 0 1.2rem; color: var(--accent); font-weight: 500; }
+#anfrage .form-note { margin: -.4rem 0 1.2rem; color: var(--accent-text); font-weight: 500; }
 
 /* Über mich: persönlicher Leitsatz am Ende des Textes */
 .motto { margin: 2.2rem 0 0; padding: 4px 0 4px 22px; border-left: 3px solid var(--accent); }
 .motto p { margin: 0; font-family: var(--head); font-weight: 500; font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.4; letter-spacing: -0.01em; color: var(--ink); }
-.motto cite { display: block; margin-top: .7rem; font-style: normal; font-size: .92rem; font-weight: 600; color: var(--accent); }
+.motto cite { display: block; margin-top: .7rem; font-style: normal; font-size: .92rem; font-weight: 600; color: var(--accent-text); }
 
 /* Startbereich am Laptop: links der Titel, rechts (durch eine feine Linie getrennt) Leistungen und Knöpfe, beide Seiten mittig auf gleicher Höhe. Am Handy bleibt alles untereinander. */
 @media (min-width: 901px) {
