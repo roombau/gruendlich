@@ -70,8 +70,8 @@ p  { margin: 0 0 1em; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-top: 22px;
-  padding-bottom: 22px;
+  padding-top: 12px;
+  padding-bottom: 12px;
 }
 
 /* Logo „gruendlich.“ – als Schrift nachgebaut, bleibt überall scharf */
@@ -227,7 +227,7 @@ p  { margin: 0 0 1em; }
   margin-top: 18px;
   align-items: end;
 }
-.hero-text { max-width: 470px; min-width: 0; }  /* Text bleibt im hellen Bereich, läuft nicht ins Foto */
+.hero-text { max-width: 440px; min-width: 0; }  /* Text bleibt im hellen Bereich, läuft nicht ins Foto */
 .hero-text p { font-size: 1.1rem; max-width: 30em; }
 .hero-person { display: flex; align-items: center; gap: 14px; margin: 1.2rem 0 0 !important; font-size: .98rem; line-height: 1.4; }
 .hero-person img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 3px #fff; }
@@ -239,7 +239,6 @@ p  { margin: 0 0 1em; }
   .hero-checks { font-size: .88rem; gap: 3px; }
   .hero-person { margin-top: 1rem !important; }
 }
-.hero-checks .uid { color: var(--muted); font-size: .88em; white-space: nowrap; }
 .hero-checks li { padding-left: 20px; position: relative; }
 .hero-checks li::before { content: ""; position: absolute; left: 2px; top: .38em; width: 10px; height: 6px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
 .hero-actions { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: 1.1rem; }
