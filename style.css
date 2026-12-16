@@ -201,7 +201,7 @@ p  { margin: 0 0 1em; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: url("bilder/hintergrund.jpg") center 45% / cover no-repeat;
+  background: url("bilder/hintergrund.jpg") center 15% / cover no-repeat;
   opacity: .4;
   filter: blur(.5px);
   -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
@@ -211,15 +211,13 @@ p  { margin: 0 0 1em; }
 .hero h1.logo-green { color: var(--logo-green); }  /* Titel im Grün vom Logo */
 .hero-bottom {
   display: grid;
-  grid-template-columns: 1fr 1.35fr;
+  grid-template-columns: 1fr;
   gap: 48px;
   margin-top: 56px;
   align-items: end;
 }
 .hero-text p { font-size: 1.15rem; max-width: 30em; }
 .hero-actions { display: flex; align-items: center; gap: 1.6rem; flex-wrap: wrap; margin-top: 1.8rem; }
-.hero-media { aspect-ratio: 16 / 11; }
-.hero-media .ph { min-height: 0; }
 
 /* Fakten-Leiste */
 .facts {
@@ -269,7 +267,7 @@ section { padding: 120px 0; }
 }
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
+  grid-template-columns: minmax(0, 340px) 1fr;  /* Foto bewusst klein */
   gap: 80px;
   align-items: center;
 }
@@ -408,7 +406,7 @@ textarea { min-height: 110px; resize: vertical; }
   .index .desc { grid-column: 2 / 3; grid-row: 2; }
   .service { grid-template-columns: 1fr; gap: 16px; }
   .service .media { grid-column: auto; aspect-ratio: 16 / 9; }
-  .about-media { aspect-ratio: 4 / 5; max-width: 480px; }
+  .about-media { aspect-ratio: 4 / 5; max-width: 300px; }
 }
 
 @media (max-width: 640px) {
