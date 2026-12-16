@@ -25,19 +25,19 @@ Damit die Seite im Browser-Pane ansehen, bevor gepusht wird.
 
 Reines HTML/CSS/JS, kein Build-Schritt.
 
-- `index.html` – Startseite: Hero (kein grosses Foto, nur ruhiger Hintergrund mit zarten Logo-Farbflächen – Wohnzimmer- und Mopp-Foto gefielen Selvihan nicht, Portrait soll nicht doppelt vorkommen; Titel, Text (wenig Text, Selvihan wollte den Startbereich ruhig und gut lesbar), rundes Foto «Selvihan Cinardere, Ihre persönliche Ansprechperson» mit Telefonnummer, Knöpfe nur «Offerte anfragen» und Telefon (WhatsApp nur als schwebender Knopf unten rechts); alles soll auf dem Handy ohne Scrollen sichtbar sein), Vertrauensleiste `.trust` mit drei Punkten (Gründlich. Zuverlässig. Persönlich.; Im Schweizer Handelsregister eingetragen; Betriebshaftpflichtversichert), Leistungsliste, Über uns (`#ueber-uns`, Portrait `bilder/portrait.jpg` – hier muss ihr Gesicht zu sehen sein), Abschluss
+- `index.html` – Startseite: Hero (kein grosses Foto, nur ruhiger Hintergrund mit zarten Logo-Farbflächen – Wohnzimmer- und Mopp-Foto gefielen Selvihan nicht, Portrait soll nicht doppelt vorkommen; Titel, Text (wenig Text, Selvihan wollte den Startbereich ruhig und gut lesbar), rundes Foto «Selvihan Cinardere, Ihre persönliche Ansprechperson» mit Telefonnummer, Knöpfe nur «Offerte anfragen» und Telefon (WhatsApp nur als schwebender Knopf unten rechts); alles soll auf dem Handy ohne Scrollen sichtbar sein), Vertrauensleiste `.trust` mit drei Punkten (Gründlich. Zuverlässig. Persönlich.; Im Schweizer Handelsregister eingetragen; Betriebshaftpflichtversichert), Leistungsliste, Über mich (`#ueber-mich`, Menüpunkt «Über mich», weil nur eine Person, Portrait `bilder/portrait.jpg` – hier muss ihr Gesicht zu sehen sein), Abschluss
 - `leistungen.html` – Leistungen in dieser Reihenfolge (Wunsch Selvihan): `#haushalt`, `#buero`, `#praxis`, `#end` (End-/Umzugsreinigung mit Entsorgung), `#senioren`, `#grund`; oben Sprungleiste `.jump`, pro Leistung Häkchen-Liste `.chk` und Link «Offerte anfragen» (`kontakt.html?leistung=…` wählt die Leistung im Formular vor, siehe `script.js`); danach FAQ. SRK nicht namentlich nennen, nur «ausgebildet».
 - `kontakt.html` – Kontaktbuttons, Formular (öffnet Mailprogramm an info@gruendlich.ag)
 - `impressum.html` – Impressum und Datenschutz, eigener Menüpunkt «Impressum» (Menü und Fusszeile auf allen Seiten verlinken hierher)
 - `style.css` – alle Styles, Farben als CSS-Variablen in `:root`
 - `script.js` – Ladebildschirm, Menü, Einblend-Animationen, Formular (Code für die Wischfläche ist noch drin, die Wischfläche selbst wurde im Dezember 2026 entfernt)
-- `bilder/` – Bilder (`portrait.jpg` = Portrait bei «Über uns» (grauer Hintergrund, `mix-blend-mode: multiply`), `hintergrund.jpg` = Selvihan bei der Arbeit, zurzeit nicht verwendet, Kreuz auf dem Shirt ist korrigiert; `haushalt.jpg`, `buero.jpg`, `praxis.jpg`, `endreinigung.jpg` für die Leistungen; `selvihan-rund.jpg` kleines rundes Foto)
+- `bilder/` – Bilder (`portrait.jpg` = Portrait bei «Über mich» (grauer Hintergrund, `mix-blend-mode: multiply`), `hintergrund.jpg` = Selvihan bei der Arbeit, zurzeit nicht verwendet, Kreuz auf dem Shirt ist korrigiert; `haushalt.jpg`, `buero.jpg`, `praxis.jpg`, `endreinigung.jpg` für die Leistungen; `selvihan-rund.jpg` kleines rundes Foto)
 - `wartung.html` + `.htaccess` – Wartungsschalter (siehe unten)
 
 ## Stil und Inhalt
 
 - Firmenstimme „wir“, nicht „ich“. Persönliches nur im Portrait-Bereich (Selvihan Cinardere, Gründerin).
-- Kundinnen und Kunden haben **eine** Ansprechperson (steht im Abschnitt «Über uns»). Auf der Startseite oben keinen eigenen Satz dazu, das hat Selvihan entfernen lassen.
+- Kundinnen und Kunden haben **eine** Ansprechperson (steht im Abschnitt «Über mich»). Auf der Startseite oben keinen eigenen Satz dazu, das hat Selvihan entfernen lassen.
 - Hintergrund überall sanftes Hellblau (`--paper` `#f1f6fb`), keine weissen Flächen. Kein farbiger Balken hinter Logo und Menü (ausprobiert und wieder entfernt, Dezember 2026).
 - Firmenname im Text immer in Logofarben:
   `<span class="brand"><span class="l-g">gruen</span><span class="l-b">dlich</span><span class="l-r">.</span></span>`
