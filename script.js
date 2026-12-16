@@ -58,6 +58,12 @@ document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new D
 // Kontaktformular: öffnet das E-Mail-Programm mit vorausgefüllter Nachricht.
 const form = document.querySelector("#anfrage");
 if (form) {
+  // Leistung aus dem Link vorauswählen (z. B. kontakt.html?leistung=Praxisreinigung)
+  try {
+    const want = new URLSearchParams(location.search).get("leistung");
+    const sel = form.querySelector("#leistung");
+    if (want && sel) for (const o of sel.options) if (o.text === want) { sel.value = o.value || o.text; break; }
+  } catch (e) {}
   form.addEventListener("submit", (ev) => {
     ev.preventDefault();
     const d = new FormData(form);
