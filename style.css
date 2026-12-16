@@ -769,7 +769,7 @@ html.loading { overflow: hidden; }
   .hero { padding-top: 64px; padding-bottom: 88px; text-align: center; }
   .hero .wrap { display: flex; flex-direction: column; align-items: center; }
   .hero h1 { font-size: clamp(2.6rem, 4.4vw, 3.8rem); }
-  .hero-services { margin: 1.4rem auto 0; max-width: 36em; font-size: 1.2rem; color: var(--muted); }
+  .hero-services { margin: 1.4rem auto 0; max-width: 30rem; font-size: 1.12rem; color: var(--muted); text-wrap: balance; }  /* schmaler als der Titel, gleichmässige Zeilen */
   .hero-bottom { margin-top: 2rem; }
   .hero-text { max-width: none; }
   .hero-actions { margin-top: 0; justify-content: center; }
