@@ -27,7 +27,8 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 
 - `index.html` – Startseite: Hero (Foto rechts), Leistungsliste, Über uns (`#ueber-uns`, Portrait Selvihan Cinardere), Abschluss
 - `leistungen.html` – Leistungen in dieser Reihenfolge (Wunsch Selvihan): `#haushalt`, `#buero`, `#praxis`, `#end` (End-/Umzugsreinigung mit Entsorgung), `#senioren`, `#grund`; danach FAQ. SRK nicht namentlich nennen, nur «ausgebildet».
-- `kontakt.html` – Kontaktbuttons, Formular (öffnet Mailprogramm an info@gruendlich.ag), Impressum, Datenschutz
+- `kontakt.html` – Kontaktbuttons, Formular (öffnet Mailprogramm an info@gruendlich.ag)
+- `impressum.html` – Impressum und Datenschutz, eigener Menüpunkt «Impressum» (Menü und Fusszeile auf allen Seiten verlinken hierher)
 - `style.css` – alle Styles, Farben als CSS-Variablen in `:root`
 - `script.js` – Ladebildschirm, Menü, Einblend-Animationen, Formular (Code für die Wischfläche ist noch drin, die Wischfläche selbst wurde im Dezember 2026 entfernt)
 - `bilder/` – Bilder (`portrait.jpg` hat einen grauen Hintergrund und wird per `mix-blend-mode: multiply` eingeblendet)
