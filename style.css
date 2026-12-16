@@ -223,7 +223,8 @@ p  { margin: 0 0 1em; }
 }
 @media (max-width: 700px) {
 }
-.hero h1 { max-width: 15ch; font-size: clamp(2rem, 3.6vw, 3.4rem); font-family: var(--body); font-weight: 400; letter-spacing: -0.03em; }  /* gross, aber nicht fett */
+.hero h1 { font-size: clamp(2.3rem, 4.2vw, 3.9rem); font-family: var(--head); font-weight: 500; letter-spacing: -0.035em; line-height: 1.08; }  /* Slogan in Logo-Schrift (Variante A, Wunsch Selvihan) */
+.hero h1 .nw { white-space: nowrap; }
 .hero h1 em { font-style: normal; color: var(--accent); white-space: nowrap; }  /* «in guten Händen.» bleibt zusammen auf einer Zeile */
 .hero-bottom {
   display: grid;
@@ -239,7 +240,7 @@ p  { margin: 0 0 1em; }
 .hero-person a { color: var(--accent); font-weight: 600; text-decoration: none; white-space: nowrap; }
 .hero-checks { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(2, max-content); gap: 8px 28px; font-size: 1rem; color: var(--ink); }
 @media (max-width: 600px) {
-  .hero h1 { font-size: 1.85rem; }
+  .hero h1 { font-size: 2.15rem; }
   .hero-text p { font-size: 1rem; }
   .hero-checks { font-size: .95rem; gap: 6px; grid-template-columns: 1fr; }
   .hero-person { margin-top: 1rem !important; }
