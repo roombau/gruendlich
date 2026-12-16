@@ -265,6 +265,14 @@ section { padding: 120px 0; }
 }
 .sec-title p { color: var(--muted); max-width: 28em; margin: 0; }
 
+/* Vertrauensleiste direkt unter dem Startbereich */
+.trust { padding: 0 0 8px; }
+.trust-list { list-style: none; margin: 0; padding: 22px 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 24px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.trust-list li { display: flex; align-items: center; gap: 12px; font-weight: 500; font-size: 1rem; }
+.trust-ic { width: 42px; height: 42px; flex: none; border-radius: 50%; display: grid; place-items: center; background: #e3f7ea; color: var(--accent); }
+@media (max-width: 900px) { .trust-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .trust-list { grid-template-columns: 1fr; gap: 10px; padding: 18px 0; } .trust-ic { width: 36px; height: 36px; } .hero { padding-bottom: 40px; } }
+
 /* Leistungs-Liste (Start) */
 .index { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
 .index a {
