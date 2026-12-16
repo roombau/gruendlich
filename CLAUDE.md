@@ -25,11 +25,11 @@ Damit die Seite im Browser-Pane ansehen, bevor gepusht wird.
 
 Reines HTML/CSS/JS, kein Build-Schritt.
 
-- `index.html` – Startseite: Hero, Fakten, Leistungsliste, Wischfläche (Canvas), Über uns (`#ueber-uns`, Portrait Selvihan Cinardere), Abschluss
+- `index.html` – Startseite: Hero (Foto rechts), Leistungsliste, Über uns (`#ueber-uns`, Portrait Selvihan Cinardere), Abschluss
 - `leistungen.html` – fünf Leistungen (`#grund`, `#end`, `#haushalt`, `#buero`, `#senioren`) und FAQ
 - `kontakt.html` – Kontaktbuttons, Formular (öffnet Mailprogramm an info@gruendlich.ag), Impressum, Datenschutz
 - `style.css` – alle Styles, Farben als CSS-Variablen in `:root`
-- `script.js` – Ladebildschirm, Menü, Einblend-Animationen, Formular, Wischfläche
+- `script.js` – Ladebildschirm, Menü, Einblend-Animationen, Formular (Code für die Wischfläche ist noch drin, die Wischfläche selbst wurde im Dezember 2026 entfernt)
 - `bilder/` – Bilder (`portrait.jpg` hat einen grauen Hintergrund und wird per `mix-blend-mode: multiply` eingeblendet)
 - `wartung.html` + `.htaccess` – Wartungsschalter (siehe unten)
 
