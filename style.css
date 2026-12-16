@@ -734,3 +734,12 @@ html.loading { overflow: hidden; }
 /* Sprungziel „Über uns“ */
 #ueber-mich { scroll-margin-top: -56px; }
 
+/* Startbereich: Leistungen als kleine Kärtchen direkt unter dem Titel (auf dem Handy sofort sichtbar) */
+.hero-services { list-style: none; margin: 1.1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; max-width: 560px; }
+.hero-services a {
+  display: inline-block; padding: 7px 14px; border-radius: 999px; font-size: .92rem; line-height: 1.3;
+  color: var(--ink); text-decoration: none; background: rgba(255, 255, 255, .75); border: 1px solid var(--line);
+  transition: border-color .2s, color .2s;
+}
+.hero-services a:hover { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 600px) { .hero-services { gap: 6px; } .hero-services a { font-size: .85rem; padding: 6px 12px; } }
