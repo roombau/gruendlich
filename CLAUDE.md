@@ -35,6 +35,7 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 - Abschluss unten auf den Seiten (`.closing`): nur ein Knopf «Anfrage schreiben» und die grosse Telefonnummer (keine drei Knöpfe mehr). Kein weiches Herunterrollen bei Links (Wunsch Selvihan). Ladebildschirm bleibt (gefällt Selvihan sehr).
 - Leistungs-Fotos ohne eigene Einblend-Animation (geruckelt, von Selvihan nicht gewünscht).
 - `bilder/` – Bilder (`portrait.jpg` = Portrait bei «Über mich» (grauer Hintergrund, `mix-blend-mode: multiply`), `hintergrund.jpg` = Selvihan bei der Arbeit, zurzeit nicht verwendet, Kreuz auf dem Shirt ist korrigiert; `haushalt.jpg`, `buero.jpg`, `praxis.jpg`, `endreinigung.jpg`, `senioren.jpg` für die Leistungen; `selvihan-rund.jpg` kleines rundes Foto)
+- Google/Suche: jede Seite hat `canonical`, Beschreibung und Teilen-Vorschau (`og:`-Tags, Bild `bilder/teilen.jpg` = Startbereich am Laptop); `index.html` enthält unsichtbare Firmenangaben für Google (`application/ld+json`, LocalBusiness), `fragen.html` die Fragen als FAQPage. Bei neuen Seiten oder geänderten Kontaktdaten diese Angaben und `sitemap.xml` mit anpassen. `robots.txt` erlaubt alles.
 - `wartung.html` + `.htaccess` – Wartungsschalter (siehe unten)
 
 ## Stil und Inhalt
