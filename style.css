@@ -207,7 +207,7 @@ p  { margin: 0 0 1em; }
   -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
           mask-image: linear-gradient(to bottom, #000 55%, transparent);
 }
-.hero h1 { max-width: 15ch; font-size: clamp(2.5rem, 6.4vw, 5.6rem); }
+.hero h1 { max-width: 15ch; font-size: clamp(2.5rem, 6.4vw, 5.6rem); font-family: var(--body); font-weight: 400; letter-spacing: -0.03em; }  /* gross, aber nicht fett, wie der Text darunter */
 .hero-bottom {
   display: grid;
   grid-template-columns: 1fr;
