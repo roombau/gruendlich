@@ -196,29 +196,17 @@ p  { margin: 0 0 1em; }
 /* ---------- Start: Hero ---------- */
 .hero { padding: 28px 0 64px; position: relative; isolation: isolate; }
 /* Hintergrundfoto rechts klar sichtbar, links weich ins Hellblau auslaufend (Text bleibt gut lesbar) */
-.hero::before {               /* Portrait von Selvihan rechts, echt statt Symbolbild */
-  content: "";
-  position: absolute;
-  top: 28px; bottom: 56px;
-  right: max(28px, calc((100% - 1184px) / 2));
-  aspect-ratio: 707 / 897;
-  z-index: -2;
-  background: url("bilder/portrait.jpg") center 18% / cover no-repeat;
-  border-radius: 28px;
-  box-shadow: 0 24px 60px rgba(30, 70, 110, .16);
-}
-.hero::after {                /* zarte Farbflächen in Logo-Blau und -Grün */
+.hero::after {                /* ruhiger Hintergrund: zarte Farbflächen in Logo-Blau und -Grün, kein Foto */
   content: "";
   position: absolute;
   inset: 0;
-  z-index: -3;
+  z-index: -1;
   background:
-    radial-gradient(circle at 80% 30%, rgba(127, 192, 245, .28), transparent 45%),
-    radial-gradient(circle at 95% 95%, rgba(49, 201, 111, .18), transparent 40%);
+    radial-gradient(circle at 82% 25%, rgba(127, 192, 245, .45), transparent 42%),
+    radial-gradient(circle at 96% 90%, rgba(49, 201, 111, .28), transparent 38%),
+    radial-gradient(circle at 60% 100%, rgba(166, 232, 192, .35), transparent 35%);
 }
-@media (min-width: 701px) { .hero-person img { display: none; } }  /* grosses Foto ersetzt das kleine runde */
 @media (max-width: 700px) {
-  .hero::before { display: none; }  /* Handy: kein grosses Foto, dafür das kleine runde neben dem Namen */
 }
 .hero h1 { max-width: 15ch; font-size: clamp(2rem, 3.6vw, 3.4rem); font-family: var(--body); font-weight: 400; letter-spacing: -0.03em; }  /* gross, aber nicht fett */
 .hero h1 em { font-style: normal; color: var(--accent); }
@@ -305,7 +293,7 @@ section { padding: 120px 0; }
   gap: 80px;
   align-items: center;
 }
-.about-media { aspect-ratio: 4 / 3; }
+.about-media { aspect-ratio: 4 / 5; }
 .about h2 { margin-bottom: 1.6rem; }
 .about p { font-size: 1.08rem; }
 .sign { font-family: var(--head); font-size: 1.3rem; font-weight: 500; margin-top: 2rem; }
@@ -461,7 +449,7 @@ textarea { min-height: 110px; resize: vertical; }
   .index .desc { grid-column: 2 / 3; grid-row: 2; }
   .service { grid-template-columns: 1fr; gap: 16px; }
   .service .media { grid-column: auto; aspect-ratio: 16 / 9; }
-  .about-media { aspect-ratio: 4 / 3; max-width: 520px; }
+  .about-media { aspect-ratio: 4 / 5; max-width: 480px; }
 }
 
 @media (max-width: 640px) {
@@ -489,7 +477,7 @@ textarea { min-height: 110px; resize: vertical; }
 }
 
 /* Portrait */
-.about-media .photo { object-position: 48% 20%; }
+.about-media .photo { object-position: center 20%; }
 .about .role { color: var(--muted); font-size: 1rem; margin: -.8rem 0 1.6rem; }
 
 /* Firmenname im Text in Logofarben */
@@ -746,7 +734,7 @@ html.loading { overflow: hidden; }
 .direct .qbtn { display: inline-flex; }
 
 /* Weisser Fotohintergrund nimmt die blaue Fläche an, statt als Rechteck abzustehen */
-.about-media .photo { border-radius: 6px; }
+.about-media .photo { mix-blend-mode: multiply; border-radius: 0; }
 .wipe-clean { background: radial-gradient(circle at 50% 45%, var(--paper) 0%, var(--paper) 40%, var(--soft) 100%); }
 
 /* Sprungziel „Über uns“ */
