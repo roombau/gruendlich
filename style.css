@@ -208,7 +208,6 @@ p  { margin: 0 0 1em; }
           mask-image: linear-gradient(to bottom, #000 55%, transparent);
 }
 .hero h1 { max-width: 15ch; font-size: clamp(2.5rem, 6.4vw, 5.6rem); }
-.hero h1.logo-green { color: var(--logo-green); }  /* Titel im Grün vom Logo */
 .hero-bottom {
   display: grid;
   grid-template-columns: 1fr;
