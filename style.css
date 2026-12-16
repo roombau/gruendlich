@@ -26,7 +26,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: auto; }  /* direkt springen, nicht herunterrollen (z. B. «Über mich» im Menü) */
 
 body {
   margin: 0;
@@ -276,6 +276,10 @@ section { padding: 120px 0; }
 .trust { padding: 0 0 8px; }
 .trust-list { list-style: none; margin: 0; padding: 22px 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .trust-list li { display: flex; align-items: center; gap: 12px; font-weight: 500; font-size: 1rem; }
+@media (min-width: 901px) {  /* Laptop: alle fünf Punkte in einer Reihe, Symbol über dem Text */
+  .trust-list { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px 20px; }
+  .trust-list li { flex-direction: column; text-align: center; gap: 10px; font-size: .95rem; line-height: 1.35; }
+}
 .trust-ic { width: 42px; height: 42px; flex: none; border-radius: 50%; display: grid; place-items: center; background: #e3f7ea; color: var(--accent); }
 @media (max-width: 900px) and (min-width: 601px) { .trust-list { grid-template-columns: 1fr; gap: 12px; } }
 @media (max-width: 600px) { .trust-list { grid-template-columns: 1fr; gap: 10px; padding: 18px 0; } .trust-ic { width: 36px; height: 36px; } .hero { padding-bottom: 40px; } }
@@ -336,7 +340,7 @@ section { padding: 120px 0; }
 .big-phone:hover { color: var(--accent); }
 
 /* ---------- Unterseiten ---------- */
-.page-hero { padding: 48px 0 64px; }
+.page-hero { padding: 48px 0 36px; }
 .page-hero h1 { font-size: clamp(2.6rem, 7vw, 6rem); }
 .page-hero p { font-size: 1.15rem; max-width: 34em; margin-top: 1.6rem; color: var(--muted); }
 
@@ -346,10 +350,10 @@ section { padding: 120px 0; }
   grid-template-columns: 70px 1fr 1fr;
   gap: 24px 48px;
   padding: 56px 0;
-  border-top: 1px solid var(--ink);
+  border-top: 1px solid var(--line);
   scroll-margin-top: 24px;
 }
-.service .no { font-size: .9rem; color: var(--muted); padding-top: .5rem; }
+.service .no { font-size: .85rem; color: var(--accent); font-weight: 600; padding-top: .55rem; }
 .service h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); }
 .service .meta { margin-top: .9rem; font-size: .9rem; color: var(--accent); font-weight: 600; }
 .service .text p { font-size: 1.05rem; }
@@ -754,3 +758,15 @@ html.loading { overflow: hidden; }
 
 /* Kontakt: Hinweis unter «Offerte anfragen» */
 #anfrage .form-note { margin: -.4rem 0 1.2rem; color: var(--accent); font-weight: 500; }
+
+/* Startbereich am Laptop: Foto gross rechts mit Name und Nummer, links Titel, Text und Knöpfe (am Handy bleibt alles untereinander) */
+@media (min-width: 901px) {
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 48px; align-items: start; grid-template-rows: auto auto 1fr; }
+  .hero-bottom, .hero-text { display: contents; }
+  .hero h1 { grid-column: 1; grid-row: 1; }
+  .hero-services { grid-column: 1; grid-row: 2; }
+  .hero-actions { grid-column: 1; grid-row: 3; margin-top: 2rem; align-self: start; }
+  .hero-person { grid-column: 2; grid-row: 1 / 4; align-self: center; flex-direction: column; text-align: center; gap: 18px; margin: 0 4vw 0 0 !important; font-size: 1.05rem; }
+  .hero-person img { width: clamp(170px, 17vw, 230px); height: auto; aspect-ratio: 1; box-shadow: 0 0 0 6px #fff, 0 18px 40px rgba(31, 122, 77, .12); }
+  .hero-person a { font-size: 1.15rem; }
+}
