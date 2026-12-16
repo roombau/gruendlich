@@ -741,5 +741,5 @@ html.loading { overflow: hidden; }
 .wipe-clean { background: radial-gradient(circle at 50% 45%, var(--paper) 0%, var(--paper) 40%, var(--soft) 100%); }
 
 /* Sprungziel „Über uns“ */
-#ueber-uns { scroll-margin-top: -56px; }
+#ueber-mich { scroll-margin-top: -56px; }
 
