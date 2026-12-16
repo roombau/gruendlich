@@ -202,13 +202,13 @@ p  { margin: 0 0 1em; }
   inset: 0;
   z-index: -1;
   background: url("bilder/hintergrund.jpg") center 45% / cover no-repeat;
-  opacity: .17;
-  filter: saturate(.7) blur(1.5px);
+  opacity: .4;
+  filter: blur(.5px);
   -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
           mask-image: linear-gradient(to bottom, #000 55%, transparent);
 }
-.hero h1 { max-width: 11ch; }
-.hero h1.logo-blue { color: var(--logo-blue); }  /* Titel im Hellblau vom Logo */
+.hero h1 { max-width: 15ch; font-size: clamp(2.5rem, 6.4vw, 5.6rem); }
+.hero h1.logo-green { color: var(--logo-green); }  /* Titel im Grün vom Logo */
 .hero-bottom {
   display: grid;
   grid-template-columns: 1fr 1.35fr;
