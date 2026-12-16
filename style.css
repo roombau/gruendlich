@@ -349,8 +349,8 @@ section { padding: 120px 0; }
   display: grid;
   grid-template-columns: 70px 1fr 1fr;
   gap: 24px 48px;
-  padding: 56px 0;
-  border-top: 1px solid var(--line);
+  padding: 72px 0;
+  border-top: 1.5px solid #8fa2b4;  /* Trennlinie zwischen den Leistungen: gut sichtbar, aber nicht hart */
   scroll-margin-top: 24px;
 }
 .service .no { font-size: .85rem; color: var(--accent); font-weight: 600; padding-top: .55rem; }
@@ -456,7 +456,7 @@ textarea { min-height: 110px; resize: vertical; }
   .hero-bottom, .sec-title, .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 36px; }
   .index a { grid-template-columns: 44px 1fr 28px; gap: 6px 16px; padding: 22px 0; }
   .index .desc { grid-column: 2 / 3; grid-row: 2; }
-  .service { grid-template-columns: 1fr; gap: 16px; }
+  .service { grid-template-columns: 1fr; gap: 16px; padding: 52px 0; }
   .service .media { grid-column: auto; aspect-ratio: 16 / 9; }
   .about-media { aspect-ratio: 4 / 5; max-width: 480px; }
 }
