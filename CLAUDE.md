@@ -31,7 +31,7 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 - `impressum.html` – Impressum und Datenschutz, eigener Menüpunkt «Impressum» (Menü und Fusszeile auf allen Seiten verlinken hierher)
 - `style.css` – alle Styles, Farben als CSS-Variablen in `:root`
 - `script.js` – Ladebildschirm, Menü, Einblend-Animationen, Formular (Code für die Wischfläche ist noch drin, die Wischfläche selbst wurde im Dezember 2026 entfernt)
-- `bilder/` – Bilder (`portrait.jpg` = Portrait bei «Über mich» (grauer Hintergrund, `mix-blend-mode: multiply`), `hintergrund.jpg` = Selvihan bei der Arbeit, zurzeit nicht verwendet, Kreuz auf dem Shirt ist korrigiert; `haushalt.jpg`, `buero.jpg`, `praxis.jpg`, `endreinigung.jpg` für die Leistungen; `selvihan-rund.jpg` kleines rundes Foto)
+- `bilder/` – Bilder (`portrait.jpg` = Portrait bei «Über mich» (grauer Hintergrund, `mix-blend-mode: multiply`), `hintergrund.jpg` = Selvihan bei der Arbeit, zurzeit nicht verwendet, Kreuz auf dem Shirt ist korrigiert; `haushalt.jpg`, `buero.jpg`, `praxis.jpg`, `endreinigung.jpg`, `senioren.jpg`, `grundreinigung.jpg` für die Leistungen; `selvihan-rund.jpg` kleines rundes Foto)
 - `wartung.html` + `.htaccess` – Wartungsschalter (siehe unten)
 
 ## Stil und Inhalt
