@@ -134,6 +134,7 @@ p  { margin: 0 0 1em; }
   transform-origin: left;
   transition: transform .25s ease;
 }
+@media (max-width: 1000px) and (min-width: 761px) { .nav-links { gap: 1.2rem; font-size: .92rem; } }  /* Tablet: 6 Menüpunkte passen neben das Logo */
 .nav-links a:hover::after,
 .nav-links a[aria-current="page"]::after { transform: scaleX(1); }
 
@@ -459,9 +460,7 @@ textarea { min-height: 110px; resize: vertical; }
   .about-media { aspect-ratio: 4 / 5; max-width: 480px; }
 }
 
-@media (max-width: 640px) {
-  body { font-size: 16px; }
-  .wrap { padding-left: 16px; padding-right: 16px; }
+@media (max-width: 760px) {  /* Menü-Knopf statt Menüzeile (6 Punkte passen nicht mehr nebeneinander) */
   .nav-toggle { display: inline-flex; }
   .nav-links {
     display: none;
@@ -476,6 +475,11 @@ textarea { min-height: 110px; resize: vertical; }
   .nav-links.open { display: flex; }
   .nav-links a { display: block; padding: 12px 0; font-size: 1.15rem; }
   .nav-links a::after { display: none; }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .wrap { padding-left: 16px; padding-right: 16px; }
   .facts { grid-template-columns: 1fr; }
   .facts div { padding: 14px 0; border-bottom: 1px solid var(--line); }
   .row { grid-template-columns: 1fr; }
