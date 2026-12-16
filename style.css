@@ -764,13 +764,13 @@ html.loading { overflow: hidden; }
 .motto p { margin: 0; font-family: var(--head); font-weight: 500; font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.4; letter-spacing: -0.01em; color: var(--ink); }
 .motto cite { display: block; margin-top: .7rem; font-style: normal; font-size: .92rem; font-weight: 600; color: var(--accent); }
 
-/* Startbereich am Laptop: über die ganze Breite verteilt – links der grosse Titel, rechts Leistungen und Knöpfe (am Handy bleibt alles wie es ist) */
+/* Startbereich am Laptop: alles mittig untereinander, ruhig und sauber, nichts wirkt leer (am Handy bleibt alles links, wie es ist) */
 @media (min-width: 901px) {
-  .hero { padding-top: 56px; padding-bottom: 88px; }
-  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); column-gap: clamp(40px, 5vw, 80px); align-items: center; }
-  .hero h1 { grid-column: 1; grid-row: 1 / span 2; font-size: clamp(2.5rem, 4.4vw, 3.5rem); }
-  .hero-services { grid-column: 2; grid-row: 1; align-self: end; margin: 0; max-width: 30em; font-size: 1.2rem; color: var(--muted); }
-  .hero-bottom { grid-column: 2; grid-row: 2; margin-top: 1.6rem; align-self: start; }
+  .hero { padding-top: 64px; padding-bottom: 88px; text-align: center; }
+  .hero .wrap { display: flex; flex-direction: column; align-items: center; }
+  .hero h1 { font-size: clamp(2.6rem, 4.4vw, 3.8rem); }
+  .hero-services { margin: 1.4rem auto 0; max-width: 36em; font-size: 1.2rem; color: var(--muted); }
+  .hero-bottom { margin-top: 2rem; }
   .hero-text { max-width: none; }
-  .hero-actions { margin-top: 0; }
+  .hero-actions { margin-top: 0; justify-content: center; }
 }
