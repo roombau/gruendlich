@@ -2,13 +2,12 @@
    Farben & Schrift – hier zentral anpassbar (z. B. ans Logo)
    ============================================================ */
 :root {
-  --paper: #dcebf8;          /* Grundfläche: sanftes Hellblau (Dezember 2026, Wunsch Selvihan) */
-  --paper-2: #d0e3f4;
-  --bar: #c6def4;            /* Balken hinter Logo und Menü */        /* etwas tiefer, für abgesetzte Bereiche */
+  --paper: #f1f6fb;          /* Grundfläche: sehr sanftes Hellblau */
+  --paper-2: #e8f0f8;        /* etwas tiefer, für abgesetzte Bereiche */
   --white: #ffffff;
   --ink: #16201c;
   --muted: #66706b;
-  --line: #bcd2e6;
+  --line: #d6e0ea;
 
   /* Logofarben */
   --logo-green: #31c96f;    /* gruen */
@@ -17,7 +16,7 @@
 
   /* Website-Farben, aus dem Logo abgeleitet */
   --accent: #1f7a4d;        /* dunkleres Grün für Buttons & Links (gut lesbar) */
-  --soft: #e9f3fc;          /* helles Blau für Flächen */
+  --soft: #e5f1fb;          /* helles Blau für Flächen */
 
   --logo: "Poppins", system-ui, sans-serif;
   --head: "Poppins", system-ui, sans-serif;  /* Titel: gleiche Schrift wie das Logo */
@@ -66,13 +65,13 @@ p  { margin: 0 0 1em; }
 .hl { color: var(--accent); }
 
 /* ---------- Header ---------- */
-.site-header { position: relative; z-index: 10; background: var(--bar); }  /* langer hellblauer Balken hinter Logo und Menü */
+.site-header { position: relative; z-index: 10; }
 .nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-top: 10px;
-  padding-bottom: 12px;
+  padding-top: 22px;
+  padding-bottom: 22px;
 }
 
 /* Logo „gruendlich.“ – als Schrift nachgebaut, bleibt überall scharf */
@@ -130,7 +129,7 @@ p  { margin: 0 0 1em; }
   position: absolute;
   left: 0; right: 0; bottom: -3px;
   height: 2px;
-  background: var(--logo-green);
+  background: var(--accent);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform .25s ease;
@@ -210,11 +209,11 @@ p  { margin: 0 0 1em; }
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(90deg, var(--paper) 0%, var(--paper) 33%, rgba(220, 235, 248, .7) 43%, rgba(220, 235, 248, 0) 56%),
-    linear-gradient(to bottom, rgba(220, 235, 248, 0) 75%, var(--paper));
+    linear-gradient(90deg, var(--paper) 0%, var(--paper) 33%, rgba(241, 246, 251, .7) 43%, rgba(241, 246, 251, 0) 56%),
+    linear-gradient(to bottom, rgba(241, 246, 251, 0) 75%, var(--paper));
 }
 @media (max-width: 700px) {
-  .hero::after { background: linear-gradient(to bottom, rgba(220, 235, 248, .55), rgba(220, 235, 248, .92) 45%, var(--paper)); }
+  .hero::after { background: linear-gradient(to bottom, rgba(241, 246, 251, .55), rgba(241, 246, 251, .92) 45%, var(--paper)); }
 }
 .hero h1 { max-width: 12ch; font-size: clamp(2.4rem, 5.4vw, 4.8rem); font-family: var(--body); font-weight: 400; letter-spacing: -0.03em; }  /* gross, aber nicht fett */
 .hero h1 em { font-style: normal; color: var(--accent); }
@@ -428,9 +427,9 @@ textarea { min-height: 110px; resize: vertical; }
     top: 100%; left: 0; right: 0;
     flex-direction: column;
     gap: 0;
-    background: var(--bar);
+    background: var(--paper);
     padding: 8px 16px 20px;
-    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--ink);
   }
   .nav-links.open { display: flex; }
   .nav-links a { display: block; padding: 12px 0; font-size: 1.15rem; }
