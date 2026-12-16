@@ -25,7 +25,7 @@ Damit die Seite im Browser-Pane ansehen, bevor gepusht wird.
 
 Reines HTML/CSS/JS, kein Build-Schritt.
 
-- `index.html` – Startseite: Hero (Foto rechts; links Titel, Text, rundes Foto «Selvihan Cinardere, Ihre persönliche Ansprechperson» mit Telefonnummer, Knöpfe, drei Häkchen), Leistungsliste, Über uns (`#ueber-uns`, Portrait Selvihan Cinardere), Abschluss
+- `index.html` – Startseite: Hero (Foto rechts; links Titel, Text, vier Vertrauens-Häkchen (Handelsregister mit UID, Betriebshaftpflicht, fester Preis per Offerte, kostenlose Nachbesserung bei Umzugsreinigung), rundes Foto «Selvihan Cinardere, Ihre persönliche Ansprechperson» mit Telefonnummer, Knöpfe nur «Offerte anfragen» und Telefon (WhatsApp nur als schwebender Knopf unten rechts); alles soll auf dem Handy ohne Scrollen sichtbar sein), Leistungsliste, Über uns (`#ueber-uns`, Portrait Selvihan Cinardere), Abschluss
 - `leistungen.html` – Leistungen in dieser Reihenfolge (Wunsch Selvihan): `#haushalt`, `#buero`, `#praxis`, `#end` (End-/Umzugsreinigung mit Entsorgung), `#senioren`, `#grund`; danach FAQ. SRK nicht namentlich nennen, nur «ausgebildet».
 - `kontakt.html` – Kontaktbuttons, Formular (öffnet Mailprogramm an info@gruendlich.ag)
 - `impressum.html` – Impressum und Datenschutz, eigener Menüpunkt «Impressum» (Menü und Fusszeile auf allen Seiten verlinken hierher)

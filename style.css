@@ -194,7 +194,7 @@ p  { margin: 0 0 1em; }
 }
 
 /* ---------- Start: Hero ---------- */
-.hero { padding: 40px 0 72px; position: relative; isolation: isolate; }
+.hero { padding: 28px 0 64px; position: relative; isolation: isolate; }
 /* Hintergrundfoto rechts klar sichtbar, links weich ins Hellblau auslaufend (Text bleibt gut lesbar) */
 .hero::before {
   content: "";
@@ -218,26 +218,31 @@ p  { margin: 0 0 1em; }
   .hero::before { width: 100%; background-position: 60% 6%; -webkit-mask-image: none; mask-image: none; }
   .hero::after { background: linear-gradient(to bottom, rgba(241, 246, 251, .55), rgba(241, 246, 251, .92) 45%, var(--paper)); }
 }
-.hero h1 { max-width: 15ch; font-size: clamp(2.2rem, 4.1vw, 3.6rem); font-family: var(--body); font-weight: 400; letter-spacing: -0.03em; }  /* gross, aber nicht fett */
+.hero h1 { max-width: 15ch; font-size: clamp(2rem, 3.6vw, 3.4rem); font-family: var(--body); font-weight: 400; letter-spacing: -0.03em; }  /* gross, aber nicht fett */
 .hero h1 em { font-style: normal; color: var(--accent); }
 .hero-bottom {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 48px;
-  margin-top: 28px;
+  margin-top: 18px;
   align-items: end;
 }
-.hero-text { max-width: 470px; min-width: 0; }
-@media (min-width: 701px) { .hero-text .hero-checks { max-width: none; flex-wrap: nowrap; white-space: nowrap; } }
-@media (max-width: 430px) { .hero-actions .btn { flex: 1 1 100%; justify-content: center; margin-right: 0; } }  /* Text bleibt im hellen Bereich, läuft nicht ins Foto */
+.hero-text { max-width: 470px; min-width: 0; }  /* Text bleibt im hellen Bereich, läuft nicht ins Foto */
 .hero-text p { font-size: 1.1rem; max-width: 30em; }
-.hero-person { display: flex; align-items: center; gap: 14px; margin: 1.4rem 0 0 !important; font-size: .98rem; line-height: 1.4; }
+.hero-person { display: flex; align-items: center; gap: 14px; margin: 1.2rem 0 0 !important; font-size: .98rem; line-height: 1.4; }
 .hero-person img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 3px #fff; }
 .hero-person a { color: var(--accent); font-weight: 600; text-decoration: none; white-space: nowrap; }
-.hero-checks { list-style: none; padding: 0; margin: 1.2rem 0 0; display: flex; flex-wrap: wrap; gap: 6px 16px; width: max-content; max-width: 100%; font-size: .92rem; color: var(--muted); }
+.hero-checks { list-style: none; padding: 0; margin: 1.1rem 0 0; display: grid; gap: 5px; font-size: .95rem; color: var(--ink); }
+@media (max-width: 600px) {
+  .hero h1 { font-size: 1.85rem; }
+  .hero-text p { font-size: 1rem; }
+  .hero-checks { font-size: .88rem; gap: 3px; }
+  .hero-person { margin-top: 1rem !important; }
+}
+.hero-checks .uid { color: var(--muted); font-size: .88em; white-space: nowrap; }
 .hero-checks li { padding-left: 20px; position: relative; }
 .hero-checks li::before { content: ""; position: absolute; left: 2px; top: .38em; width: 10px; height: 6px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
-.hero-actions { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: 1.4rem; }
+.hero-actions { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: 1.1rem; }
 
 /* Fakten-Leiste */
 .facts {
