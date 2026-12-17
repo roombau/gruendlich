@@ -780,3 +780,13 @@ html.loading { overflow: hidden; }
   .hero-text { max-width: none; }
   .hero-actions { margin-top: 0; flex-wrap: nowrap; }
 }
+
+/* Startbereich: kleines rundes Foto mit Name, dezent (Foto gross erst bei «Über mich») */
+.hero-photo { display: flex; align-items: center; gap: 12px; margin: 1.1rem 0 0; }
+.hero-photo img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 3px solid #fff; box-shadow: 0 4px 14px rgba(22, 32, 28, .1); flex: none; }
+.hero-photo figcaption { font-size: .88rem; line-height: 1.35; color: var(--muted); }
+.hero-photo strong { display: block; color: var(--ink); font-weight: 600; }
+@media (min-width: 901px) {
+  .hero-photo { margin: 0 0 1.4rem; gap: 14px; }
+  .hero-photo img { width: 72px; height: 72px; }
+}
