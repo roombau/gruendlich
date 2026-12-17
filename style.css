@@ -770,13 +770,13 @@ html.loading { overflow: hidden; }
 @media (min-width: 901px) {
   .hero { padding-top: 48px; padding-bottom: 64px; min-height: min(60vh, 620px); display: flex; align-items: center; }  /* Startbereich als grosses Titelbild */
   .hero > .wrap { width: 100%; }
-  .hero .wrap { display: grid; grid-template-columns: auto minmax(270px, 1fr); column-gap: clamp(44px, 5.5vw, 84px); align-items: center; }
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(380px, auto); column-gap: clamp(44px, 5.5vw, 84px); align-items: center; }
   .hero h1 { font-size: clamp(2.9rem, 5.2vw, 4.3rem); }
-  .hero-side { border-left: 1.5px solid #c9d7e3; padding: 10px 0 10px clamp(32px, 3.4vw, 52px); max-width: 21rem; }
-  .hero-services { margin: 0; font-size: 1.08rem; line-height: 1.65; color: var(--ink); font-weight: 500; text-wrap: balance; }  /* am PC deutlicher */  /* dunkleres Grau: gut lesbar */
+  .hero-side { border-left: 1.5px solid #c9d7e3; padding: 10px 0 10px clamp(32px, 3.4vw, 52px); max-width: 25rem; }
+  .hero-services { margin: 0; font-size: 1.05rem; line-height: 1.6; color: #2c3530; font-weight: 400; text-wrap: pretty; }  /* am PC deutlich, aber ruhig: weniger, gleichmässigere Zeilen */  /* dunkleres Grau: gut lesbar */
   .hero-bottom { margin-top: 1.8rem; }
-  .hero .btn { padding: 10px 16px; font-size: .88rem; white-space: nowrap; }  /* rechts kleiner, damit der Titel wirkt */
-  .hero .qbtn.icon-only .ic { width: 34px; height: 34px; }
+  .hero .btn { padding: 14px 24px; font-size: 1rem; white-space: nowrap; box-shadow: 0 8px 20px rgba(26, 145, 80, .25); }  /* Offerte-Knopf gut sichtbar */  /* rechts kleiner, damit der Titel wirkt */
+  .hero .qbtn.icon-only .ic { width: 42px; height: 42px; }
   .hero-text { max-width: none; }
   .hero-actions { margin-top: 0; flex-wrap: nowrap; }
 }
@@ -788,8 +788,8 @@ html.loading { overflow: hidden; }
 .hero-photo figcaption { font-size: .9rem; line-height: 1.35; color: var(--muted); }
 .hero-photo strong { display: block; color: var(--ink); font-weight: 600; }
 @media (min-width: 901px) {
-  .hero-photo { margin-top: 1.5rem; gap: 16px; }
-  .hero-photo img { width: 84px; height: 84px; }
+  .hero-photo { margin-top: 1.4rem; gap: 14px; }
+  .hero-photo img { width: 60px; height: 60px; }
 }
 
 /* Startbereich Handy: Offerte, Anrufen und E-Mail in einer Reihe */
@@ -802,6 +802,12 @@ html.loading { overflow: hidden; }
 
 /* Menü am PC: gleiche Schrift, aber kräftiger und dunkler, damit es besser hervorsticht */
 @media (min-width: 761px) {
-  .nav-links { font-size: 1.02rem; font-weight: 600; }
+  .nav-links { font-size: 1.02rem; font-weight: 500; }
   .nav-links a { color: var(--ink); }
+}
+
+/* Kleine Laptops: Titel minim kleiner, damit rechts alle drei Knöpfe Platz haben */
+@media (min-width: 901px) and (max-width: 1150px) {
+  .hero h1 { font-size: 2.6rem; }
+  .hero .wrap { column-gap: 36px; }
 }
