@@ -49,7 +49,7 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 - Kontaktbuttons: WhatsApp grün (Originallogo), Anrufen helleres Blau (`--call-blue`), E-Mail schwarz.
 - Grüntöne: Logo hat sein eigenes Grün (`--logo-green`, nicht ändern); alles andere Grüne (Knöpfe, Titel-Akzent, Symbole, Akzentstriche) einheitlich `--accent` `#1a9150` (frisch, nah am Logo, Variante A von Selvihan gewählt), kleine grüne Schrift `--accent-text` `#157f45` (lesbar), helle Flächen `rgba(26,145,80,.1)`. Telefon-Knopf `--call-blue` `#3a9ae0` (nah am Logo-Blau). WhatsApp bleibt im Original-Grün. «innert 30 Tagen» ist korrektes Schweizerdeutsch, so lassen.
 - Schriften: Poppins (Logo und Titel), Instrument Sans (Text).
-- Kontakt: +41 76 557 68 58, info@gruendlich.ag, Gartenstrasse 15, 4313 Möhlin. Bezahlung auf Rechnung, 30 Tage. Offerte kostenlos und unverbindlich; Besichtigung vor Ort nur in der Region Möhlin kostenlos, weiter weg per Fotos oder Video-Anruf (Fahrten lohnen sich sonst nicht). Erfahrung: 12 Jahre. In der Vertrauensleiste nur «12 Jahre Erfahrung» (ohne «Reinigung und Betreuung», passt sonst nicht zu ihrem Alter); Text bei «Über mich» so lassen, wie er ist (Wunsch Selvihan).
+- Kontakt: +41 76 557 68 58, info@gruendlich.ag, Gartenstrasse 15, 4313 Möhlin. Bezahlung auf Rechnung, 30 Tage. Besichtigung und Offerte kostenlos und unverbindlich – auf der Website ohne Einschränkung so schreiben (einladend wie die Konkurrenz). Weit entfernte kleine Aufträge klärt Selvihan persönlich am Telefon (z. B. Fotos/Video statt Besuch), das steht nicht auf der Website. Erfahrung: 12 Jahre. In der Vertrauensleiste nur «12 Jahre Erfahrung» (ohne «Reinigung und Betreuung», passt sonst nicht zu ihrem Alter); Text bei «Über mich» so lassen, wie er ist (Wunsch Selvihan).
 
 ## Wartungsschalter
 
