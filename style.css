@@ -791,3 +791,11 @@ html.loading { overflow: hidden; }
   .hero-photo { margin-top: 1.5rem; gap: 16px; }
   .hero-photo img { width: 84px; height: 84px; }
 }
+
+/* Startbereich Handy: Offerte, Anrufen und E-Mail in einer Reihe */
+@media (max-width: 900px) {
+  .hero-actions { flex-wrap: nowrap; gap: 8px; }
+  .hero-actions .btn { padding: 14px 18px; white-space: nowrap; margin-right: 4px; }
+  .hero-actions .qbtn.icon-only { padding: 4px; }
+  .hero-actions .qbtn.icon-only .ic { width: 42px; height: 42px; }
+}
