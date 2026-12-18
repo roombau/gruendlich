@@ -63,3 +63,10 @@ Die Datei wird nur im Hostinger-Dateimanager angelegt oder gelöscht, nie ins Gi
 
 - DNS bei Metanet (Website-Einträge A/CNAME und E-Mail-Einträge MX/SPF/DKIM/DMARC). Die E-Mail läuft über Metanet Business Mail, die Website über Hostinger.
 - Keine Passwörter oder Zugangsdaten ins Repo schreiben.
+
+## Offene Punkte vor dem Online-Stellen (Stand 18. Dez. 2026)
+
+1. «Über mich»-Text überarbeiten: Schwangerschaft raus. Vorschlag 1: «Durch meine Arbeit in der Pflege und in der Reinigung weiss ich: Gründliche Sauberkeit ist Vertrauenssache. Wenn Sie mir Ihre Räume anvertrauen, nehme ich dieses Vertrauen ernst. / Mit gruendlich. verbinde ich meine zwei grossen Leidenschaften unter einem Dach: die Reinigung und die Unterstützung älterer Menschen.» Vorschlag 2: «Ich habe in der Pflege und in der Reinigung gearbeitet und dabei gelernt: … gehe ich sorgfältig damit um. / Mit gruendlich. bringe ich zusammen, was mir am Herzen liegt: …». Pflege und Reinigung gleichberechtigt, Leitsatz bleibt. Evtl. ein kurzer Satz, warum sie sich selbständig gemacht hat (Selvihan bespricht das noch).
+2. Formular per E-Mail (Web3Forms): Selvihan registriert sich mit info@gruendlich.ag auf web3forms.com und schickt den Zugangsschlüssel; danach Formular umbauen und testen (auch Spam-Ordner prüfen).
+3. Online stellen: Bruder löscht `offline.txt` im Hostinger-Dateimanager.
+4. Danach: Google Search Console (Website anmelden, `sitemap.xml` einreichen), Website im Google-Unternehmensprofil eintragen, auf dem eigenen Handy Formular, Anruf- und WhatsApp-Knopf testen.
