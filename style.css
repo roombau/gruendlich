@@ -141,19 +141,18 @@ p  { margin: 0 0 1em; }
 .nav-links a:hover::after,
 .nav-links a[aria-current="page"]::after { transform: scaleX(1); }
 
-.nav-toggle {  /* Handy: «Menü» in Logo-Schrift, schwarz, mit hellem weissem Rahmen, auf Höhe der Logo-Schrift (Variante C, Wunsch Selvihan) */
+.nav-toggle {  /* Handy: drei Striche und «Menü» in Logo-Schrift, schwarz, ohne Rahmen (Variante A, Dez. 2026, Wunsch Selvihan) */
   display: none;
   align-items: center;
   gap: 9px;
   transform: translateY(8px);  /* Mitte des Knopfs auf Höhe der Buchstaben (das Kreuz macht das Logo oben höher) */
-  background: rgba(255, 255, 255, .8);
-  border: 1px solid var(--line);
-  border-radius: 999px;
+  background: none;
+  border: 0;
   font-family: var(--head);
-  font-size: 1rem;
+  font-size: 1.05rem;
   font-weight: 600;
   cursor: pointer;
-  padding: 8px 15px 8px 13px;
+  padding: 8px 0 8px 8px;
   color: var(--ink);
 }
 .nav-toggle::before {  /* drei Striche, beim Öffnen ein X */

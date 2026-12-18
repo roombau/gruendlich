@@ -32,6 +32,7 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 - `impressum.html` – Impressum und Datenschutz, eigener Menüpunkt «Impressum» (Menü und Fusszeile auf allen Seiten verlinken hierher)
 - `style.css` – alle Styles, Farben als CSS-Variablen in `:root`
 - `script.js` – Ladebildschirm, Menü, Einblend-Animationen, Formular (Code für die Wischfläche ist noch drin, die Wischfläche selbst wurde im Dezember 2026 entfernt)
+- Menü-Knopf am Handy: drei Striche und «Menü», ohne Rahmen und Hintergrund (Variante A, Dez. 2026). Titel am Handy `min(1.9rem, 7.8vw)`, Bindestrich nah am «n» (schmales Leerzeichen), rechts Abstand zum Rand. Seite seitlich nicht verschiebbar (`overflow-x: clip`).
 - Abschluss unten auf den Seiten (`.closing`): nur ein Knopf «Anfrage schreiben» und die grosse Telefonnummer (keine drei Knöpfe mehr). Kein weiches Herunterrollen bei Links (Wunsch Selvihan). Ladebildschirm bleibt (gefällt Selvihan sehr).
 - Leistungs-Fotos ohne eigene Einblend-Animation (geruckelt, von Selvihan nicht gewünscht).
 - `bilder/` – Bilder (`portrait.jpg` = Portrait bei «Über mich» (grauer Hintergrund, `mix-blend-mode: multiply`), `hintergrund.jpg` = Selvihan bei der Arbeit, zurzeit nicht verwendet, Kreuz auf dem Shirt ist korrigiert; `haushalt.jpg`, `buero.jpg`, `praxis.jpg`, `endreinigung.jpg`, `senioren.jpg` für die Leistungen; `selvihan-rund.jpg` kleines rundes Foto im Startbereich)
