@@ -323,8 +323,8 @@ section { padding: 120px 0; }
 
 /* Abschluss */
 .closing { text-align: left; }
-.closing h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); }  /* ruhiger, nicht mehr riesig (Wunsch Selvihan, Dez. 2026) */
-.closing-sub { color: var(--muted); font-size: 1.1rem; margin: .7rem 0 0; }
+.closing h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); text-wrap: balance; }  /* kein einzelnes Wort allein auf der letzten Zeile */  /* ruhiger, nicht mehr riesig (Wunsch Selvihan, Dez. 2026) */
+.closing-sub { color: var(--muted); font-size: 1.1rem; margin: .7rem 0 0; text-wrap: balance; }
 .closing-row {
   display: flex;
   justify-content: space-between;
