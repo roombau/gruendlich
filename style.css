@@ -244,7 +244,7 @@ p  { margin: 0 0 1em; }
 .hero-person a { color: var(--accent-text); font-weight: 600; text-decoration: none; white-space: nowrap; }
 .hero-checks { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(2, max-content); gap: 8px 28px; font-size: 1rem; color: var(--ink); }
 @media (max-width: 600px) {
-  .hero h1 { font-size: min(2rem, 8.4vw); }  /* sehr schmale Handys: Titel passt in die Breite */
+  .hero h1 { font-size: min(1.9rem, 7.8vw); }  /* sehr schmale Handys: Titel passt in die Breite */
   .hero-text p { font-size: 1rem; }
   .hero-checks { font-size: .95rem; gap: 6px; grid-template-columns: 1fr; }
   .hero-person { margin-top: 1rem !important; }
