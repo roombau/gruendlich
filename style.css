@@ -844,3 +844,5 @@ html.loading { overflow: hidden; }
 
 /* Sehr kleine Handys (320px): Knöpfe dürfen umbrechen */
 @media (max-width: 340px) { .hero-actions { flex-wrap: wrap !important; } }
+
+.spam-note { font-size: .82rem; color: var(--muted); margin: .7rem 0 0; }  /* Hinweis unter «Absenden» (Wunsch Selvihan) */
