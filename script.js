@@ -55,7 +55,8 @@ document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 // Jahr im Footer
 document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
 
-// Kontaktformular: öffnet das E-Mail-Programm mit vorausgefüllter Nachricht.
+// Kontaktformular: schickt die Anfrage über Web3Forms direkt an info@gruendlich.ag.
+// Klappt das nicht (z. B. kein Internet), öffnet sich wie früher das E-Mail-Programm.
 const form = document.querySelector("#anfrage");
 if (form) {
   // Leistung aus dem Link vorauswählen (z. B. kontakt.html?leistung=Praxisreinigung)
@@ -64,9 +65,15 @@ if (form) {
     const sel = form.querySelector("#leistung");
     if (want && sel) for (const o of sel.options) if (o.text === want) { sel.value = o.value || o.text; break; }
   } catch (e) {}
-  form.addEventListener("submit", (ev) => {
-    ev.preventDefault();
-    const d = new FormData(form);
+  const status = form.querySelector(".form-status");
+  const btn = form.querySelector('button[type="submit"]');
+  const show = (msg, ok) => {
+    if (!status) return;
+    status.hidden = false;
+    status.textContent = msg;
+    status.classList.toggle("is-error", !ok);
+  };
+  const mailFallback = (d) => {
     const subject = `Anfrage: ${d.get("leistung")}`;
     const body =
       `Name: ${d.get("name")}\n` +
@@ -82,6 +89,42 @@ if (form) {
     document.body.appendChild(link);
     link.click();
     link.remove();
+  };
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const d = new FormData(form);
+    if (d.get("botcheck")) return; // Spam-Roboter
+    const data = {
+      access_key: form.dataset.key,
+      subject: `Neue Anfrage: ${d.get("leistung")} – ${d.get("name")}`,
+      from_name: "gruendlich. Website",
+      replyto: d.get("email"),
+      Name: d.get("name"),
+      Telefon: d.get("telefon") || "-",
+      "E-Mail": d.get("email"),
+      Ort: d.get("ort") || "-",
+      Leistung: d.get("leistung"),
+      "Wie oft": d.get("rhythmus"),
+      Nachricht: d.get("nachricht") || "-",
+    };
+    if (btn) btn.disabled = true;
+    show("Wird gesendet …", true);
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(data),
+      });
+      const out = await res.json().catch(() => ({}));
+      if (!res.ok || out.success === false) throw new Error(out.message || res.status);
+      form.reset();
+      show("Vielen Dank! Ihre Anfrage ist angekommen. Wir melden uns so rasch wie möglich bei Ihnen.", true);
+    } catch (e) {
+      show("Das Senden hat leider nicht geklappt. Es öffnet sich Ihr E-Mail-Programm – oder rufen Sie uns an: 076 557 68 58.", false);
+      mailFallback(d);
+    } finally {
+      if (btn) btn.disabled = false;
+    }
   });
 }
 

@@ -865,3 +865,9 @@ html.loading { overflow: hidden; }
 @media (max-width: 900px) { .hero-bg img:first-child { object-position: 0% 35%; } }  /* Handy: Selvihan eher rechts */
 @media (min-width: 901px) { .hero-bg img:first-child { left: auto; width: 58%; object-position: 50% 30%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 40%); mask-image: linear-gradient(90deg, transparent, #000 40%); } }  /* Laptop: Hochformat-Foto nur rechts, links bleibt der Titel ruhig */
 
+
+/* Formular: Rückmeldung nach dem Absenden, unsichtbares Feld gegen Spam-Roboter */
+.form-status { margin: .9rem 0 0; padding: 12px 14px; border-radius: 10px; background: rgba(26,145,80,.1); color: var(--accent-text); font-weight: 500; }
+.form-status.is-error { background: rgba(248,3,2,.08); color: #a3261f; }
+.botcheck { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+#anfrage button[disabled] { opacity: .6; cursor: wait; }

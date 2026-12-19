@@ -78,7 +78,7 @@
       </div>
 
       <!-- data-mail: Adresse, an die Anfragen gehen -->
-      <form id="anfrage" data-mail="info@gruendlich.ag">
+      <form id="anfrage" data-mail="info@gruendlich.ag" data-key="3f493da6-3206-45a9-806a-3c25a7c1d362">
         <h2>Offerte anfragen</h2>
         <p class="form-note">Besichtigung und Offerte sind kostenlos und unverbindlich.</p>
         <div class="row">
@@ -117,8 +117,10 @@
           <label for="nachricht">Nachricht</label>
           <textarea id="nachricht" name="nachricht" placeholder="z. B. 3½ Zimmer, Abgabe am 30. Juni"></textarea>
         </div>
+        <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div>
           <button type="submit" class="btn">Absenden <span aria-hidden="true">→</span></button>
+          <p class="form-status" role="status" aria-live="polite" hidden></p>
           <p class="spam-note">Unsere Antwort kann gelegentlich im Spam-Ordner landen. Bitte schauen Sie auch dort nach.</p>
         </div>
       </form>
