@@ -846,3 +846,22 @@ html.loading { overflow: hidden; }
 @media (max-width: 340px) { .hero-actions { flex-wrap: wrap !important; } }
 
 .spam-note { font-size: .82rem; color: var(--muted); margin: .7rem 0 0; }  /* Hinweis unter «Absenden» (Wunsch Selvihan) */
+
+/* Diashow hinter dem Startbereich: 3 Fotos, wechseln alle 3 Sekunden (Dez. 2026) */
+.hero-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden; }
+.hero-bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: herobg 9s infinite; }
+.hero-bg img:nth-child(2) { animation-delay: 3s; }
+.hero-bg img:nth-child(3) { animation-delay: 6s; }
+.hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(241,246,251,.84) 0%, rgba(241,246,251,.74) 45%, rgba(241,246,251,.66) 100%); }
+@media (max-width: 900px) { .hero-bg::after { background: linear-gradient(180deg, rgba(241,246,251,.82), rgba(241,246,251,.74) 60%, rgba(241,246,251,.9)); } }
+.hero:has(.hero-bg)::after { opacity: .45; }  /* helle Farbflächen etwas zurücknehmen, damit das Foto sichtbar ist */
+.hero-bg img { filter: saturate(.85); }
+@keyframes herobg { 0% { opacity: 0; } 8% { opacity: 1; } 33% { opacity: 1; } 41% { opacity: 0; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .hero-bg img { animation: none; } .hero-bg img:first-child { opacity: 1; } }
+.hero-bg { -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent); mask-image: linear-gradient(to bottom, #000 78%, transparent); }  /* unten weich auslaufen */
+/* Leistungszeilen halbfett und dunkler, damit sie über den Fotos gut lesbar sind (Variante 1a) */
+.hero-services, .hero-list li { font-weight: 500 !important; color: #14201a !important; }
+.hero-bg img:first-child { object-position: 50% 35%; filter: brightness(1.3) contrast(.72) saturate(.8); }  /* Badezimmer-Foto gespiegelt, etwas heller, damit die dunklen Haare die Schrift nicht stören */
+@media (max-width: 900px) { .hero-bg img:first-child { object-position: 0% 35%; } }  /* Handy: Selvihan eher rechts */
+@media (min-width: 901px) { .hero-bg img:first-child { left: auto; width: 58%; object-position: 50% 30%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 40%); mask-image: linear-gradient(90deg, transparent, #000 40%); } }  /* Laptop: Hochformat-Foto nur rechts, links bleibt der Titel ruhig */
+
