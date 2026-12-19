@@ -69,4 +69,5 @@ Die Datei wird nur im Hostinger-Dateimanager angelegt oder gelöscht, nie ins Gi
 1. «Über mich»: erledigt 19. Dez. 2026 (Schwangerschaft raus, neuer Text «Sauberkeit und Menschen, das sind meine zwei Welten …»). Evtl. noch ein Satz, warum sie sich selbständig gemacht hat.
 2. Formular per E-Mail (Web3Forms): Selvihan registriert sich mit info@gruendlich.ag auf web3forms.com und schickt den Zugangsschlüssel; danach Formular umbauen und testen (auch Spam-Ordner prüfen).
 3. Online stellen: Bruder löscht `offline.txt` im Hostinger-Dateimanager.
-4. Danach: Google Search Console (Website anmelden, `sitemap.xml` einreichen), Website im Google-Unternehmensprofil eintragen, auf dem eigenen Handy Formular, Anruf- und WhatsApp-Knopf testen.
+4. Diashow im Startbereich (nur in der Vorschau fertig): drei Fotos ganz hinter dem Startbereich, wechseln alle 3 Sekunden, leichter heller Schleier, unten weich auslaufend; erstes Foto Selvihan (`hintergrund.jpg`), dann Wohnzimmer und Küche, später eigene Fotos aus Bad, Wohnzimmer, Küche. Dazu Leistungszeilen halbfett und dunkler (`font-weight: 500`, `#14201a`, Variante 1a). Auf die Website, sobald die eigenen Fotos da sind.
+5. Danach: Google Search Console (Website anmelden, `sitemap.xml` einreichen), Website im Google-Unternehmensprofil eintragen, auf dem eigenen Handy Formular, Anruf- und WhatsApp-Knopf testen.
