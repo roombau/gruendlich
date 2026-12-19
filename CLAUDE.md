@@ -50,7 +50,7 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 - Kontaktbuttons: WhatsApp grün (Originallogo), Anrufen helleres Blau (`--call-blue`), E-Mail schwarz.
 - Grüntöne: Logo hat sein eigenes Grün (`--logo-green`, nicht ändern); alles andere Grüne (Knöpfe, Titel-Akzent, Symbole, Akzentstriche) einheitlich `--accent` `#1a9150` (frisch, nah am Logo, Variante A von Selvihan gewählt), kleine grüne Schrift `--accent-text` `#157f45` (lesbar), helle Flächen `rgba(26,145,80,.1)`. Telefon-Knopf `--call-blue` `#3a9ae0` (nah am Logo-Blau). WhatsApp bleibt im Original-Grün. «innert 30 Tagen» ist korrektes Schweizerdeutsch, so lassen.
 - Schriften: Poppins (Logo und Titel), Instrument Sans (Text).
-- Kontakt: +41 76 557 68 58, info@gruendlich.ag, Gartenstrasse 15, 4313 Möhlin. Erreichbar Mo bis Fr, 8 bis 17 Uhr. Bezahlung auf Rechnung, 30 Tage. Besichtigung und Offerte kostenlos und unverbindlich – auf der Website ohne Einschränkung so schreiben (einladend wie die Konkurrenz). Weit entfernte kleine Aufträge klärt Selvihan persönlich am Telefon (z. B. Fotos/Video statt Besuch), das steht nicht auf der Website. Erfahrung: 12 Jahre. In der Vertrauensleiste nur «12 Jahre Erfahrung» (ohne «Reinigung und Betreuung», passt sonst nicht zu ihrem Alter); Text bei «Über mich» so lassen, wie er ist (Wunsch Selvihan).
+- Kontakt: +41 76 557 68 58, info@gruendlich.ag, Gartenstrasse 15, 4313 Möhlin. Erreichbar Mo bis Fr, 8 bis 17 Uhr. Bezahlung auf Rechnung, 30 Tage. Besichtigung und Offerte kostenlos und unverbindlich – auf der Website ohne Einschränkung so schreiben (einladend wie die Konkurrenz). Weit entfernte kleine Aufträge klärt Selvihan persönlich am Telefon (z. B. Fotos/Video statt Besuch), das steht nicht auf der Website. Erfahrung: 12 Jahre. In der Vertrauensleiste nur «12 Jahre Erfahrung» (ohne «Reinigung und Betreuung», passt sonst nicht zu ihrem Alter); Text bei «Über mich» im Dez. 2026 neu geschrieben (Pflege und Reinigung gleichberechtigt, keine Schwangerschaft); Leitsatz bleibt.
 
 ## Wartungsschalter
 
@@ -66,7 +66,7 @@ Die Datei wird nur im Hostinger-Dateimanager angelegt oder gelöscht, nie ins Gi
 
 ## Offene Punkte vor dem Online-Stellen (Stand 18. Dez. 2026)
 
-1. «Über mich»-Text überarbeiten: Schwangerschaft raus. Vorschlag 1: «Durch meine Arbeit in der Pflege und in der Reinigung weiss ich: Gründliche Sauberkeit ist Vertrauenssache. Wenn Sie mir Ihre Räume anvertrauen, nehme ich dieses Vertrauen ernst. / Mit gruendlich. verbinde ich meine zwei grossen Leidenschaften unter einem Dach: die Reinigung und die Unterstützung älterer Menschen.» Vorschlag 2: «Ich habe in der Pflege und in der Reinigung gearbeitet und dabei gelernt: … gehe ich sorgfältig damit um. / Mit gruendlich. bringe ich zusammen, was mir am Herzen liegt: …». Pflege und Reinigung gleichberechtigt, Leitsatz bleibt. Evtl. ein kurzer Satz, warum sie sich selbständig gemacht hat (Selvihan bespricht das noch).
+1. «Über mich»: erledigt 19. Dez. 2026 (Schwangerschaft raus, neuer Text «Sauberkeit und Menschen, das sind meine zwei Welten …»). Evtl. noch ein Satz, warum sie sich selbständig gemacht hat.
 2. Formular per E-Mail (Web3Forms): Selvihan registriert sich mit info@gruendlich.ag auf web3forms.com und schickt den Zugangsschlüssel; danach Formular umbauen und testen (auch Spam-Ordner prüfen).
 3. Online stellen: Bruder löscht `offline.txt` im Hostinger-Dateimanager.
 4. Danach: Google Search Console (Website anmelden, `sitemap.xml` einreichen), Website im Google-Unternehmensprofil eintragen, auf dem eigenen Handy Formular, Anruf- und WhatsApp-Knopf testen.
