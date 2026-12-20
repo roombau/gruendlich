@@ -41,7 +41,7 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 
 ## Stil und Inhalt
 
-- Firmenname im Handelsregister (Einzelunternehmen): «Selvihan Cinardere-gründlich». So in Impressum und Fusszeile. «gruendlich.» ist die Marke (Logo, Fliesstext).
+- Firmenname im Handelsregister (Einzelunternehmen): «Selvihan Cinardere-gruendlich». So in Impressum und Fusszeile. «gruendlich.» ist die Marke (Logo, Fliesstext).
 
 - Firmenstimme „wir“, nicht „ich“. Persönliches nur im Portrait-Bereich (Selvihan Cinardere, Gründerin).
 - Kundinnen und Kunden haben **eine** Ansprechperson (steht im Abschnitt «Über mich»). Auf der Startseite oben keinen eigenen Satz dazu, das hat Selvihan entfernen lassen.
