@@ -55,6 +55,10 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 - Schriften: Poppins (Logo und Titel), Instrument Sans (Text).
 - Kontakt: +41 76 557 68 58, info@gruendlich.ag, Gartenstrasse 15, 4313 Möhlin. Erreichbar Mo bis Fr, 8 bis 17 Uhr. Bezahlung auf Rechnung, 30 Tage. Besichtigung und Offerte kostenlos und unverbindlich – auf der Website ohne Einschränkung so schreiben (einladend wie die Konkurrenz). Weit entfernte kleine Aufträge klärt Selvihan persönlich am Telefon (z. B. Fotos/Video statt Besuch), das steht nicht auf der Website. Erfahrung: 12 Jahre. In der Vertrauensleiste nur «12 Jahre Erfahrung» (ohne «Reinigung und Betreuung», passt sonst nicht zu ihrem Alter); Text bei «Über mich» im Dez. 2026 neu geschrieben (Pflege und Reinigung gleichberechtigt, keine Schwangerschaft, kein Leitsatz mehr).
 
+## Vorschau-Stand 26. Dez. 2026 (NICHT online)
+
+Am 26. Dez. 2026 wurden viele Änderungen (Preise, Preisliste Umzug, 8 Vertrauenspunkte, WhatsApp-Hinweis, Einsatzgebiet Fricktal/Basel, farbige Titel usw.) kurz online gestellt und auf Wunsch von Selvihan wieder rückgängig gemacht. Sie liegen nur in der Vorschau (Commit 3d07e3f enthält sie). Nur nach ausdrücklichem «Jetzt hochladen» online stellen.
+
 ## Wartungsschalter
 
 Liegt die Datei `offline.txt` (genau so geschrieben) im Hostinger-Ordner `public_html`,
