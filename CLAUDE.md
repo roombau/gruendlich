@@ -55,18 +55,6 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 - Schriften: Poppins (Logo und Titel), Instrument Sans (Text).
 - Kontakt: +41 76 557 68 58, info@gruendlich.ag, Gartenstrasse 15, 4313 Möhlin. Erreichbar Mo bis Fr, 8 bis 17 Uhr. Bezahlung auf Rechnung, 30 Tage. Besichtigung und Offerte kostenlos und unverbindlich – auf der Website ohne Einschränkung so schreiben (einladend wie die Konkurrenz). Weit entfernte kleine Aufträge klärt Selvihan persönlich am Telefon (z. B. Fotos/Video statt Besuch), das steht nicht auf der Website. Erfahrung: 12 Jahre. In der Vertrauensleiste nur «12 Jahre Erfahrung» (ohne «Reinigung und Betreuung», passt sonst nicht zu ihrem Alter); Text bei «Über mich» im Dez. 2026 neu geschrieben (Pflege und Reinigung gleichberechtigt, keine Schwangerschaft, kein Leitsatz mehr).
 
-## Stand 26. Dez. 2026 (Wünsche Selvihan, alles live)
-
-- Vertrauensleiste: 8 Punkte (Gründlich. Zuverlässig. Persönlich.; 12 Jahre Erfahrung in Pflege und Reinigung; Offerte innert 24 Stunden; Transparente Preise; 100 % Abnahmegarantie; Im Schweizer Handelsregister eingetragen; 100 % betriebshaftpflichtversichert bei der AXA; Auf Rechnung, zahlbar innert 30 Tagen), am Laptop 2 Reihen à 4, auf grün-blauer Fläche, Symbole in grünen Kreisen.
-- Preise (Startseite «Was wir machen» und `leistungen.html` `.svc-price`): Haushalt ab 45, Büro ab 50, Praxis ab 55 Fr./Std., End-/Umzugsreinigung Fixpreis ab 550 Fr., Unterstützung ab 50 Fr./Std.
-- Endreinigung: Preiskarten `.pcards` Wohnung (grün: 1–1½ Zi. 550–650, 2–2½ 650–750, 3–3½ 750–900, 4–4½ 900–1050) und Einfamilienhaus (blau: 3–3½ 1100–1250, 4–4½ 1300–1500, 5–5½ 1700–1900, 6–6½ 1900–2150). Keine Wohnungspreise ab 5 Zimmern. «Balkon und Keller» ohne «nach Absprache»; neue Wohnung reinigen nicht mehr erwähnt.
-- Unterstützung: «Ausgebildet in der Betreuung, mit langjähriger Erfahrung und Herz»; kein «Geduld» im Text.
-- WhatsApp-Hinweis `.wa-note` «Offerte auch ohne Besichtigung möglich» (Fotos, Video, Videoanruf WhatsApp/FaceTime, innert 24 Std.) auf der Startseite unter der Leistungsliste und im Formular auf `kontakt.html`.
-- Einsatzgebiet: Fricktal, Basel-Land und Basel-Stadt (ca. 25 km um Möhlin), 26 Orte als Kästchen in `fragen.html` («Wo sind Sie tätig?»). Nicht mehr «Deutschschweiz».
-- Abschluss unten auf Start, Leistungen, Fragen: Nummer (blau), info@gruendlich.ag (grün), «Mo bis Fr, 8 bis 17 Uhr» (gelbes Uhr-Symbol), darunter «Am Wochenende für dringende Fälle erreichbar» (nicht «Notfälle»).
-- Mehr Farbe: grosse Titel (auch Begrüssungstitel) im Verlauf Grün → Blau, «in guten Händen.» bleibt grün; Leistungen als farbige Flächen, abwechselnd Grün und Blau; Logo oben grösser (2.5rem, Handy 2.1rem); Diashow 6 Sekunden pro Foto, sanfter Übergang. Kleine Leistungs-Fotos (max. 280px) unter Titel und Preis.
-- Ältere Angaben weiter oben in dieser Datei, die dem widersprechen, gelten nicht mehr.
-
 ## Wartungsschalter
 
 Liegt die Datei `offline.txt` (genau so geschrieben) im Hostinger-Ordner `public_html`,

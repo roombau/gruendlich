@@ -279,8 +279,8 @@ section { padding: 120px 0; }
 .trust-list { list-style: none; margin: 0; padding: 22px 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .trust-list li { display: flex; align-items: center; gap: 12px; font-weight: 500; font-size: 1rem; }
 @media (min-width: 901px) {  /* Laptop: alle fünf Punkte in einer Reihe, Symbol über dem Text */
-  .trust-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px 20px; padding-left: 48px; padding-right: 48px; }  /* Abstand zum Rand und zum WhatsApp-Knopf */
-  .trust-list li { flex-direction: column; text-align: center; gap: 10px; font-size: .95rem; line-height: 1.35; flex: 0 0 calc(25% - 15px); }
+  .trust-list { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px 20px; padding-left: 48px; padding-right: 48px; }  /* Abstand zum Rand und zum WhatsApp-Knopf */
+  .trust-list li { flex-direction: column; text-align: center; gap: 10px; font-size: .95rem; line-height: 1.35; }
 }
 .trust-ic { width: 42px; height: 42px; flex: none; border-radius: 50%; display: grid; place-items: center; background: rgba(26, 145, 80, .1); color: var(--accent); }  /* gleiches Grün wie Knöpfe, nur hell */
 @media (max-width: 900px) and (min-width: 601px) { .trust-list { grid-template-columns: 1fr; gap: 12px; } }
@@ -849,9 +849,9 @@ html.loading { overflow: hidden; }
 
 /* Diashow hinter dem Startbereich: 3 Fotos, wechseln alle 3 Sekunden (Dez. 2026) */
 .hero-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden; }
-.hero-bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: herobg 18s infinite;  /* jedes Foto ca. 6 Sekunden, weicher Übergang 1,5 Sekunden */ }
-.hero-bg img:nth-child(2) { animation-delay: 6s; }
-.hero-bg img:nth-child(3) { animation-delay: 12s; }
+.hero-bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: herobg 9s infinite; }
+.hero-bg img:nth-child(2) { animation-delay: 3s; }
+.hero-bg img:nth-child(3) { animation-delay: 6s; }
 .hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(241,246,251,.84) 0%, rgba(241,246,251,.74) 45%, rgba(241,246,251,.66) 100%); }
 @media (max-width: 900px) { .hero-bg::after { background: linear-gradient(180deg, rgba(241,246,251,.82), rgba(241,246,251,.74) 60%, rgba(241,246,251,.9)); } }
 .hero:has(.hero-bg)::after { opacity: .45; }  /* helle Farbflächen etwas zurücknehmen, damit das Foto sichtbar ist */
@@ -871,153 +871,3 @@ html.loading { overflow: hidden; }
 .form-status.is-error { background: rgba(248,3,2,.08); color: #a3261f; }
 .botcheck { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 #anfrage button[disabled] { opacity: .6; cursor: wait; }
-
-/* Einsatzgebiet: Dörfer als Kästchen (Frage «Wo sind Sie tätig?») */
-.faq .orte { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; max-width: 44em; }
-.faq .orte li { background: rgba(26, 145, 80, .1); color: var(--accent-text); font-weight: 500; font-size: .92rem; padding: 6px 12px; border-radius: 99px; }
-.faq details p:has(+ .orte) { padding-bottom: 14px; }
-.faq details p.orte-note { font-size: .92rem; }
-
-/* Preise bei «Was wir machen» (Variante B) */
-.index a{grid-template-columns:70px 1fr auto 40px}
-.index .price{background:rgba(26,145,80,.1);color:var(--accent-text);font-weight:600;font-size:.98rem;white-space:nowrap;padding:8px 16px;border-radius:99px}
-.index .price small{font-weight:400;font-size:.85rem;margin-left:4px}
-@media(max-width:900px){.index a{grid-template-columns:44px 1fr 28px}.index .price{grid-column:2/3;grid-row:2;justify-self:start;font-size:.88rem;padding:5px 12px;margin-top:4px}.index .arrow{grid-column:3;grid-row:1}}
-/* Hinweis Offerte ohne Besichtigung */
-.wa-note{margin-top:32px;display:flex;align-items:center;gap:18px;padding:20px 24px;border-radius:16px;background:rgba(37,211,102,.09);border:1px solid rgba(37,211,102,.25)}
-.wa-note p{margin:0;flex:1;font-size:1rem;line-height:1.5}
-.wa-ic{width:44px;height:44px;flex:none;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center}.wa-ic svg{width:24px;height:24px}
-.wa-btn{flex:none;background:#25d366;color:#fff;font-weight:600;text-decoration:none;padding:12px 20px;border-radius:99px;white-space:nowrap}
-@media(max-width:700px){.wa-note{flex-wrap:wrap;padding:18px}.wa-note p{flex:1 1 calc(100% - 64px);font-size:.95rem}.wa-btn{width:100%;text-align:center}}
-
-/* Vorschau Dez. 2026: Fotos bei den Leistungen viel kleiner, Preis unter dem Titel (Wunsch Selvihan) */
-.svc-price{display:inline-block;margin-top:14px;background:rgba(26,145,80,.1);color:var(--accent-text);font-weight:600;font-size:1rem;padding:7px 16px;border-radius:99px;white-space:nowrap}
-.svc-price small{font-weight:400;font-size:.86rem;margin-left:5px}
-.service .media{grid-column:2/3;grid-row:2;align-self:start;width:100%;max-width:280px;aspect-ratio:4/3;margin-top:0}
-@media(max-width:900px){.service .media{grid-column:auto;grid-row:auto;max-width:240px;aspect-ratio:4/3}}
-@media(min-width:901px){.service .text{grid-column:3;grid-row:1/3}.service .no{grid-row:1}.service{grid-template-rows:auto 1fr}}
-
-/* Vorschau: Preisliste Endreinigung nach Wohnungsgrösse */
-.ptab{margin-top:22px;font-size:.96rem}
-.ptab strong{font-weight:600}
-.ptab table{width:100%;max-width:420px;margin-top:10px;border-collapse:collapse;background:rgba(26,145,80,.06);border-radius:8px;overflow:hidden}
-.ptab th,.ptab td{text-align:left;padding:9px 14px;border-bottom:1px solid rgba(26,145,80,.15)}
-.ptab th{font-weight:600;font-size:.85rem;color:var(--accent-text);background:rgba(26,145,80,.1)}
-.ptab td:last-child,.ptab th:last-child{text-align:right;white-space:nowrap;font-weight:600}
-.ptab tr:last-child td{border-bottom:0}
-.ptab table{max-width:480px}
-.ptab td:nth-child(2),.ptab th:nth-child(2){text-align:right;white-space:nowrap;font-weight:600}
-@media(max-width:480px){.ptab th,.ptab td{padding:8px 9px;font-size:.88rem}}
-
-/* Vorschau: Preise als zwei getrennte Karten Wohnung / Einfamilienhaus */
-.pcards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px;max-width:560px}
-.pcard{background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(20,40,60,.07);overflow:hidden;border:1px solid rgba(26,145,80,.14)}
-.pcard-h{display:flex;align-items:center;gap:10px;padding:13px 16px;font-family:Poppins,sans-serif;font-weight:600;font-size:1.02rem;color:#fff}
-.p-flat .pcard-h{background:var(--accent)}
-.p-house .pcard-h{background:var(--call-blue)}
-.pcard-i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.2)}
-.pcard-i svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.pcard ul{list-style:none;margin:0;padding:4px 16px 8px}
-.pcard li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #e6edf3;font-size:.93rem;color:var(--ink)}
-.pcard li:last-child{border-bottom:0}
-.pcard li b{font-weight:600;white-space:nowrap}
-.p-flat li b{color:var(--accent-text)}
-.p-house li b{color:#1f6fae}
-@media(max-width:560px){.pcards{grid-template-columns:1fr}}
-.pcard li span{white-space:nowrap}
-@media(min-width:561px){.pcard ul{padding:4px 12px 8px}.pcard li{font-size:.88rem;gap:6px}}
-.pcards{grid-template-columns:repeat(auto-fit,minmax(232px,1fr))}
-@media(max-width:560px){.pcards{grid-template-columns:1fr}}
-
-/* Vorschau: unter der Nummer E-Mail und Erreichbarkeit */
-.closing-contact{display:flex;flex-direction:column;gap:6px}
-.closing-mail{color:var(--ink);font-weight:600;font-size:1.15rem;text-decoration:none}
-.closing-mail:hover{color:var(--accent-text)}
-.closing-hours{color:var(--muted);font-size:.98rem}
-/* Mail und Erreichbarkeit so gross wie die Nummer (Wunsch Selvihan) */
-.closing-contact{gap:8px}
-.closing-mail,.closing-hours{font-family:var(--head);font-size:clamp(1.5rem,3vw,2.2rem);font-weight:500;letter-spacing:-0.02em;color:var(--ink)}
-.closing-hours{color:var(--muted)}
-
-/* farbiger: Symbole in Kreisen, Nummer blau, Mail grün */
-.cc{display:inline-flex;align-items:center;gap:14px;text-decoration:none}
-.cc-i{flex:0 0 auto;display:grid;place-items:center;width:46px;height:46px;border-radius:50%}
-.cc-i svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.cc-phone{color:var(--call-blue)!important}.cc-phone .cc-i{background:var(--call-blue)}
-.cc-mail{color:var(--accent)!important}.cc-mail .cc-i{background:var(--accent)}
-.cc-hours{color:var(--ink)!important}.cc-hours .cc-i{background:#f3b23a}
-.closing-contact{gap:14px}
-@media(max-width:600px){.cc-i{width:38px;height:38px}.cc-i svg{width:19px;height:19px}.cc{gap:11px}.closing-mail,.closing-hours,.closing-contact .big-phone{font-size:1.35rem}}
-
-/* ===== Vorschau «farbiger und lebhafter, mehr Grün» (Wunsch Selvihan, 26. Dez. 2026) ===== */
-/* Vertrauensleiste: grüne Fläche, kräftige grüne Symbole */
-.trust-list{background:linear-gradient(135deg,rgba(26,145,80,.10),rgba(127,192,245,.14));border:0;border-radius:18px;padding:30px 24px}
-.trust-ic{background:var(--accent);color:#fff;box-shadow:0 4px 12px rgba(26,145,80,.25)}
-/* Titel der Abschnitte mit grünem Strich */
-.sec-title h2,.about h2,.closing h2{position:relative}
-.sec-title h2::after,.about h2::after{content:"";display:block;width:64px;height:5px;border-radius:3px;margin-top:14px;background:linear-gradient(90deg,var(--accent),var(--logo-green,#31c96f))}
-/* «Was wir machen»: grüne Nummern, grüne Linie, lebendiger Hover */
-.index{border-top:2px solid var(--accent)}
-.index .no{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;font-weight:600;font-size:.85rem}
-.index a{border-left:4px solid transparent;transition:background .2s,border-color .2s,padding .25s}
-.index a:hover{background:rgba(26,145,80,.07);border-left-color:var(--accent)}
-.index .arrow{color:var(--accent)}
-/* Über mich: zarte grüne Fläche */
-.about{background:linear-gradient(180deg,rgba(26,145,80,.07),rgba(127,192,245,.10))}
-/* Abschluss als farbige Karte */
-.closing .wrap{background:linear-gradient(135deg,rgba(26,145,80,.13),rgba(127,192,245,.18));border-radius:24px;padding:56px clamp(24px,5vw,64px)}
-/* Knöpfe etwas kräftiger */
-.btn{box-shadow:0 6px 16px rgba(26,145,80,.28)}
-/* Fusszeile grün getönt */
-.site-footer{background:rgba(26,145,80,.09);border-top:3px solid var(--accent)}
-/* Leistungen: grüne Nummern-Kreise, Häkchen in grünen Kreisen */
-.service .no{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;padding-top:0;align-self:start;margin-top:.3rem}
-.service{border-top:2px solid rgba(26,145,80,.35)}
-.service .chk li{padding-left:30px}
-.service .chk li::before{left:0;top:.2em;width:18px;height:18px;border:0;border-radius:50%;transform:none;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
-/* Häufige Fragen: grüne Plus-Kreise */
-.faq summary::after{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-size:1.3rem;flex:none}
-.faq details[open] summary{color:var(--accent-text)}
-@media(max-width:900px){.closing .wrap{padding:36px 22px;border-radius:18px}.trust-list{padding:22px 16px}.index .no{width:32px;height:32px;font-size:.78rem}.service .no{width:34px;height:34px}}
-.trust-list li{min-width:0;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
-/* Logo oben links grösser (Wunsch Selvihan) */
-.nav .logo, header .logo{font-size:2.5rem}
-@media(max-width:760px){.nav .logo, header .logo{font-size:2.1rem}}
-
-.closing-note{margin:-6px 0 0 60px;font-family:var(--head);font-weight:500;font-size:clamp(1.05rem,1.6vw,1.3rem);color:var(--accent-text)}
-@media(max-width:600px){.closing-note{margin-left:49px;font-size:1.02rem}}
-
-/* WhatsApp-Hinweis im Formular auf Kontakt */
-.wa-note-form{margin:18px 0 26px}
-.wa-note.wa-note-form{display:grid!important;grid-template-columns:44px 1fr;align-items:start;gap:12px 16px;flex-direction:unset}
-.wa-note-form p{margin:0;font-size:.97rem;line-height:1.55}
-.wa-note-form .wa-btn{grid-column:1/-1;justify-self:start}
-@media(max-width:600px){.wa-note-form .wa-btn{justify-self:stretch;text-align:center}}
-.wa-note-form p{color:var(--ink)}.wa-note-form p b{color:var(--ink)}
-
-/* ===== Leistungen farbiger: Grün und Logo-Blau abwechselnd (Wunsch Selvihan, 26. Dez. 2026) ===== */
-:root{--blue-strong:#3a9ae0;--blue-text:#1f6fae;--blue-soft:rgba(127,192,245,.18)}
-.page-hero h1{position:relative}
-.page-hero h1::after{content:"";display:block;width:90px;height:6px;border-radius:3px;margin-top:16px;background:linear-gradient(90deg,var(--accent),var(--logo-blue,#7fc0f5))}
-.service{border-top:0;border-radius:22px;padding:48px clamp(20px,3vw,40px);margin:0 0 28px;background:linear-gradient(135deg,rgba(26,145,80,.08),rgba(127,192,245,.10))}
-.service:nth-of-type(even){background:linear-gradient(135deg,rgba(127,192,245,.22),rgba(127,192,245,.08))}
-.service:nth-of-type(even) .no{background:var(--blue-strong)}
-.service:nth-of-type(even) .meta{color:var(--blue-text)}
-.service:nth-of-type(even) .svc-price{background:rgba(58,154,224,.14);color:var(--blue-text)}
-.service:nth-of-type(even) .chk li::before{background-color:var(--blue-strong)}
-.service:nth-of-type(even) .svc-cta{color:var(--blue-text)}
-.service .media{box-shadow:0 8px 22px rgba(20,40,60,.12);border:4px solid #fff}
-.service:nth-of-type(odd) .media{border-color:rgba(26,145,80,.25)}
-.service:nth-of-type(even) .media{border-color:rgba(58,154,224,.3)}
-@media(max-width:900px){.service{padding:30px 18px;margin-bottom:18px;border-radius:16px}}
-
-/* ===== Grosse Titel in Logofarben mit sanftem Verlauf Grün → Blau (Wunsch Selvihan, 26. Dez. 2026) ===== */
-.page-hero h1,.sec-title h2,.service h2,.about h2,.closing h2,.index h3,#anfrage h2,.legal h2{
-  background:linear-gradient(100deg,#1a9150 0%,#25b065 40%,#3a9ae0 100%);
-  -webkit-background-clip:text;background-clip:text;
-  -webkit-text-fill-color:transparent;color:transparent;
-  width:fit-content;max-width:100%;padding-bottom:.08em}
-/* Begrüssungstitel ebenfalls im Verlauf, «in guten Händen.» bleibt kräftig grün */
-.hero h1{background:linear-gradient(100deg,#1a9150 0%,#25b065 40%,#3a9ae0 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;width:fit-content;max-width:100%;padding-bottom:.08em}
-.hero h1 em{-webkit-text-fill-color:var(--accent);color:var(--accent)}
-.hero h1{padding-right:.2em;width:max-content;max-width:none}@media(max-width:760px){.hero h1{width:auto;max-width:100%}}
