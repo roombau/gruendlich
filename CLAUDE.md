@@ -66,6 +66,9 @@ Weiterhin: nur nach ausdrücklichem Ja online stellen.
 - Menü «Leistungen» klappt auf (fünf Leistungen, ohne «Alle Leistungen»), Code am Ende von `script.js`.
 - Preise: Haushalt 45/50/55 Fr. (wöchentlich und häufiger / alle 2 Wochen / monatlich), Büro ab 50, Praxis ab 55, Unterstützung ab 50 Fr. pro Stunde, Umzug Fixpreis ab 550 Fr. mit Preislisten für Wohnung und Einfamilienhaus.
 - Umzug «Auf Wunsch machen wir auch»: Löcher ausbessern, Wände streichen, Entsorgung, gegen Aufpreis. Selvihan klärt mit der AXA, ob Streichen und Löcher versichert sind.
+- Fotos/Video statt Besichtigung nur bei der Umzugsreinigung. Bei Haushalt, Büro, Praxis und Unterstützung zuerst persönlich kennenlernen (Vertrauen auf beiden Seiten, danach genauer Preis).
+- Startseite: «So einfach geht's» entfernt. Vertrauenspunkte am Handy: eine weisse Fläche, zwei nebeneinander, Emoji links, feine Linien (farbige und grosse Kacheln waren zu übertrieben). «Was wir machen» bewusst klein. Hinweise unter den Knöpfen hellgrün (gelb war zu übertrieben).
+- Haushaltspreise: dreimal der gleiche Smiley, keine Erklärung «Warum ab?».
 - Emojis: 🏡 🏢 🩺 🔑 🫶, überall gleich. Farben pro Leistung: Grün-, Blau- und Türkistöne, kein Violett oder Orange.
 - `style.css` und `script.js` sind mit `?v=JJJJMMTT` eingebunden: bei Änderungen an diesen Dateien die Zahl in allen Seiten erhöhen, sonst zeigen Browser die alte Version.
 
