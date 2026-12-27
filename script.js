@@ -251,3 +251,22 @@ if (wipe) {
 if (inFrame) {
   document.querySelectorAll('a[href^="tel:"], a[href^="mailto:"]').forEach((a) => (a.target = "_blank"));
 }
+
+// Aufklapp-Menü «Leistungen»
+document.querySelectorAll(".has-sub").forEach((li) => {
+  const btn = li.querySelector(".sub-toggle");
+  const set = (on) => { li.classList.toggle("open", on); btn.setAttribute("aria-expanded", on); };
+  btn.addEventListener("click", () => set(!li.classList.contains("open")));
+  document.addEventListener("click", (e) => { if (!li.contains(e.target)) set(false); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && li.classList.contains("open")) { set(false); btn.focus(); }
+  });
+});
+
+// «alle Orte ansehen» bei den Leistungen
+document.querySelectorAll(".wo-btn").forEach((b) => b.addEventListener("click", () => {
+  const box = document.getElementById(b.getAttribute("aria-controls"));
+  box.hidden = !box.hidden;
+  b.setAttribute("aria-expanded", !box.hidden);
+  b.textContent = box.hidden ? "alle Orte ansehen" : "Orte ausblenden";
+}));

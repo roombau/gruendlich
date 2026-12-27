@@ -55,9 +55,19 @@ Reines HTML/CSS/JS, kein Build-Schritt.
 - Schriften: Poppins (Logo und Titel), Instrument Sans (Text).
 - Kontakt: +41 76 557 68 58, info@gruendlich.ag, Gartenstrasse 15, 4313 Möhlin. Erreichbar Mo bis Fr, 8 bis 17 Uhr. Bezahlung auf Rechnung, 30 Tage. Besichtigung und Offerte kostenlos und unverbindlich – auf der Website ohne Einschränkung so schreiben (einladend wie die Konkurrenz). Weit entfernte kleine Aufträge klärt Selvihan persönlich am Telefon (z. B. Fotos/Video statt Besuch), das steht nicht auf der Website. Erfahrung: 12 Jahre. In der Vertrauensleiste nur «12 Jahre Erfahrung» (ohne «Reinigung und Betreuung», passt sonst nicht zu ihrem Alter); Text bei «Über mich» im Dez. 2026 neu geschrieben (Pflege und Reinigung gleichberechtigt, keine Schwangerschaft, kein Leitsatz mehr).
 
-## Vorschau-Stand 26. Dez. 2026 (NICHT online)
+## Neue Version seit 27. Dez. 2026 (online)
 
-Am 26. Dez. 2026 wurden viele Änderungen (Preise, Preisliste Umzug, 8 Vertrauenspunkte, WhatsApp-Hinweis, Einsatzgebiet Fricktal/Basel, farbige Titel usw.) kurz online gestellt und auf Wunsch von Selvihan wieder rückgängig gemacht. Sie liegen nur in der Vorschau (Commit 3d07e3f enthält sie). Nur nach ausdrücklichem «Jetzt hochladen» online stellen.
+Von Selvihan am 27. Dez. 2026 mit klarem Ja freigegeben. Wo dieser Abschnitt dem Text oben widerspricht, gilt dieser Abschnitt.
+Weiterhin: nur nach ausdrücklichem Ja online stellen.
+
+- Seiten: `index.html`, `leistungen.html` (alle Leistungen zusammen), fünf Einzelseiten (`haushaltsreinigung-moehlin.html`, `bueroreinigung-moehlin.html`, `praxisreinigung-moehlin.html`, `umzugsreinigung-moehlin.html`, `alltagshilfe-senioren-moehlin.html`), `ueber-mich.html`, `reinigung-fricktal-basel.html` (Einsatzgebiet), `fragen.html`, `kontakt.html`, `impressum.html` (nur in der Fusszeile).
+- Leistungstexte und Preise stehen auf `leistungen.html` und auf der Einzelseite: immer beide ändern, dazu `fragen.html` und die Kacheln auf `index.html`.
+- «in Möhlin» nicht in sichtbare Titel (Wunsch Selvihan), nur in `<title>` für Google. Oben im Text «in Möhlin und Umgebung (alle Orte ansehen)» mit aufklappbarer Liste der 45 Orte. Keine eigenen Seiten pro Dorf (Spam-Gefahr bei Google).
+- Menü «Leistungen» klappt auf (fünf Leistungen, ohne «Alle Leistungen»), Code am Ende von `script.js`.
+- Preise: Haushalt 45/50/55 Fr. (wöchentlich und häufiger / alle 2 Wochen / monatlich), Büro ab 50, Praxis ab 55, Unterstützung ab 50 Fr. pro Stunde, Umzug Fixpreis ab 550 Fr. mit Preislisten für Wohnung und Einfamilienhaus.
+- Umzug «Auf Wunsch machen wir auch»: Löcher ausbessern, Wände streichen, Entsorgung, gegen Aufpreis. Selvihan klärt mit der AXA, ob Streichen und Löcher versichert sind.
+- Emojis: 🏡 🏢 🩺 🔑 🫶, überall gleich. Farben pro Leistung: Grün-, Blau- und Türkistöne, kein Violett oder Orange.
+- `style.css` und `script.js` sind mit `?v=JJJJMMTT` eingebunden: bei Änderungen an diesen Dateien die Zahl in allen Seiten erhöhen, sonst zeigen Browser die alte Version.
 
 ## Wartungsschalter
 

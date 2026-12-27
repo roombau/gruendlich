@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Leistungen – Haushalts-, Büro-, Praxis- und Umzugsreinigung in Möhlin | gruendlich.</title>
-  <meta name="description" content="Haushaltsreinigung, Büroreinigung, Praxisreinigung, End- und Umzugsreinigung mit Entsorgung und Unterstützung für Senioren. Standort Möhlin, tätig in der Deutschschweiz.">
+  <meta name="description" content="Ihre Reinigungsfirma in Möhlin: Haushaltsreinigung, Büroreinigung, Praxisreinigung, End- und Umzugsreinigung mit Entsorgung und Unterstützung für Senioren. Standort Möhlin, tätig im Fricktal, in Basel-Land und Basel-Stadt.">
   <link rel="canonical" href="https://gruendlich.ag/leistungen.html">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_CH">
   <meta property="og:site_name" content="gruendlich.">
   <meta property="og:title" content="Leistungen – Haushalts-, Büro-, Praxis- und Umzugsreinigung in Möhlin | gruendlich.">
-  <meta property="og:description" content="Haushaltsreinigung, Büroreinigung, Praxisreinigung, End- und Umzugsreinigung mit Entsorgung und Unterstützung für Senioren. Standort Möhlin, tätig in der Deutschschweiz.">
+  <meta property="og:description" content="Ihre Reinigungsfirma in Möhlin: Haushaltsreinigung, Büroreinigung, Praxisreinigung, End- und Umzugsreinigung mit Entsorgung und Unterstützung für Senioren. Standort Möhlin, tätig im Fricktal, in Basel-Land und Basel-Stadt.">
   <meta property="og:url" content="https://gruendlich.ag/leistungen.html">
   <meta property="og:image" content="https://gruendlich.ag/bilder/teilen.jpg">
   <link rel="icon" href="favicon-logo.svg" type="image/svg+xml">
@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261227">
   <script>try{document.documentElement.classList.add(sessionStorage.getItem("gl-seen")?"no-loader":"loading")}catch(e){document.documentElement.classList.add("no-loader")}</script>
 </head>
 <body>
@@ -42,11 +42,10 @@
     <button class="nav-toggle" aria-expanded="false">Menü</button>
     <ul class="nav-links">
       <li><a href="index.html">Start</a></li>
-      <li><a href="leistungen.html" aria-current="page">Leistungen</a></li>
-      <li><a href="index.html#ueber-mich">Über mich</a></li>
+      <li class="has-sub is-current"><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-leistungen">Leistungen</button><ul class="sub" id="sub-leistungen"><li><a href="haushaltsreinigung-moehlin.html"><span aria-hidden="true">🏡</span>Haushaltsreinigung</a></li><li><a href="bueroreinigung-moehlin.html"><span aria-hidden="true">🏢</span>Büroreinigung</a></li><li><a href="praxisreinigung-moehlin.html"><span aria-hidden="true">🩺</span>Praxisreinigung</a></li><li><a href="umzugsreinigung-moehlin.html"><span aria-hidden="true">🔑</span>Umzugsreinigung</a></li><li><a href="alltagshilfe-senioren-moehlin.html"><span aria-hidden="true">🫶</span>Alltagshilfe für Senioren</a></li></ul></li>
+      <li><a href="ueber-mich.html">Über mich</a></li>
       <li><a href="fragen.html">Häufige Fragen</a></li>
       <li><a href="kontakt.html">Kontakt</a></li>
-      <li><a href="impressum.html">Impressum</a></li>
     </ul>
   </div>
 </header>
@@ -55,7 +54,14 @@
   <section class="page-hero">
     <div class="wrap">
       <h1>Leistungen</h1>
-      <p>Von der regelmässigen Haushaltsreinigung bis zur Unterstützung im Alltag: alles aus einer Hand, gründlich und persönlich.</p>
+      <p>Ob Zuhause, Büro, Praxis oder Umzug: Wir arbeiten mit höchstem Anspruch, sorgfältig, diskret und bis ins kleinste Detail. Und wenn Sie im Alltag Unterstützung brauchen, sind wir auch da. Als Reinigungsfirma aus Möhlin kommen wir zu Ihnen nach Rheinfelden, Kaiseraugst, ins ganze Fricktal, nach Basel-Land und Basel-Stadt.</p>
+      <nav class="jump" aria-label="Direkt zur Leistung">
+        <a href="#haushalt" class="j-g">Haushalt</a>
+        <a href="#buero" class="j-b">Büro</a>
+        <a href="#praxis" class="j-g">Praxis</a>
+        <a href="#end" class="j-b">Endreinigung</a>
+        <a href="#senioren" class="j-g">Unterstützung</a>
+      </nav>
     </div>
   </section>
 
@@ -63,17 +69,21 @@
     <div class="wrap">
 
       <article class="service reveal" id="haushalt">
-        <span class="no">01</span>
+        <header class="svc-head"><span class="no no-emo" aria-hidden="true">🏡</span><div class="svc-tt"><h2>Haushaltsreinigung</h2><p class="svc-say">Sauberkeit, die man spürt.</p></div></header>
         <div>
-          <h2>Haushaltsreinigung</h2>
+          
           <p class="meta">Regelmässig, ganz nach Ihrem Wunsch</p>
+          <p class="svc-price">ab 45 Fr.<small>pro Stunde</small></p>
         </div>
         <div class="text">
-          <p>Damit Ihr Zuhause im Alltag sauber bleibt. Wir kommen regelmässig vorbei und kennen mit der Zeit Ihre Wohnung und Ihre Wünsche.</p>
-          <div class="incl"><strong>Dazu gehören:</strong>
-            <ul class="chk"><li>Staubsaugen und Böden feucht aufnehmen</li><li>Bad und WC</li><li>Küche</li><li>Staub wischen und Oberflächen reinigen</li></ul>
-          </div>
+          <p>Damit Ihr Zuhause im Alltag sauber bleibt und Sie mehr Zeit für sich haben. Mit der Zeit kennen wir Ihre Wohnung und wissen, was Ihnen wichtig ist.</p>
+          <div class="same"><span aria-hidden="true">🤝</span><p><b>Eine feste Person für Sie.</b> So kennt sie Ihr Zuhause und Ihre Wünsche, und Sie wissen, wem Sie die Türe öffnen.</p></div>
+          <details class="more"><summary><span class="more-t">Was ist dabei?</span><span class="more-open">Mehr anzeigen</span><span class="more-close">Weniger anzeigen</span></summary><div class="more-body">
+            <div class="chk-groups"><div class="chk-group"><h4>Wohn- und Schlafräume</h4><ul class="chk"><li>Staubsaugen und Böden feucht aufnehmen</li><li>Staub wischen auf Möbeln, Regalen und Ablagen</li><li>Türen, Türgriffe und Lichtschalter abwischen</li><li>Spiegel und Glasflächen reinigen</li></ul></div><div class="chk-group"><h4>Küche</h4><ul class="chk"><li>Arbeitsflächen, Herd und Spüle reinigen</li><li>Fronten und Griffe der Schränke abwischen</li><li>Kühlschrank, Backofen und Geräte aussen reinigen</li><li>Abfall leeren und entsorgen</li></ul></div><div class="chk-group"><h4>Bad und WC</h4><ul class="chk"><li>WC, Lavabo, Dusche und Badewanne reinigen</li><li>Armaturen entkalken und polieren</li><li>Fliesen und Spiegel reinigen</li><li>Böden feucht aufnehmen</li></ul></div><div class="chk-group"><h4>Auf Wunsch</h4><ul class="chk"><li>Fenster putzen</li><li>Kühlschrank oder Backofen innen reinigen</li></ul></div></div>
+          </div></details>
+          <div class="foto-offer preis-fak hh-box"><div class="fo-h"><span aria-hidden="true">🗓️</span><strong>Preis pro Stunde, je nach Häufigkeit</strong></div><div class="fo-b"><ul><li><span aria-hidden="true">🤩</span><em>Wöchentlich und häufiger</em><b>45 Fr.</b></li><li><span aria-hidden="true">😊</span><em>Alle 2 Wochen</em><b>50 Fr.</b></li><li><span aria-hidden="true">🙂</span><em>Einmal im Monat</em><b>55 Fr.</b></li></ul><p class="pf-end">Warum «ab»? Wenn wir regelmässig kommen, bleibt Ihre Wohnung sauber und jede Reinigung geht schneller. Darum ist der Preis bei wöchentlicher und häufigerer Reinigung am tiefsten, zum Beispiel auch alle 2 Tage.</p></div></div>
           <a class="svc-cta" href="kontakt.html?leistung=Haushaltsreinigung#anfrage">Offerte anfragen <span aria-hidden="true">→</span></a>
+          <a class="svc-more" href="haushaltsreinigung-moehlin.html">Mehr zu: Haushaltsreinigung</a>
         </div>
         <div class="media">
           <img src="bilder/haushalt.jpg" alt="Helles, frisch gereinigtes Wohnzimmer mit Parkett, Sofa und Blick auf den Rhein; Staubsauger und Mopp stehen bereit" class="photo" width="1600" height="900">
@@ -81,17 +91,19 @@
       </article>
 
       <article class="service reveal" id="buero">
-        <span class="no">02</span>
+        <header class="svc-head"><span class="no no-emo" aria-hidden="true">🏢</span><div class="svc-tt"><h2>Büroreinigung</h2><p class="svc-say">Ein Büro, das Eindruck macht.</p></div></header>
         <div>
-          <h2>Büroreinigung</h2>
+          
           <p class="meta">Regelmässig, ausserhalb Ihrer Öffnungszeiten</p>
+          <p class="svc-price">ab 50 Fr.<small>pro Stunde</small></p>
         </div>
         <div class="text">
-          <p>Für Büros, Ateliers und Läden. Wir kommen dann, wenn niemand arbeitet: frühmorgens, abends oder am Wochenende.</p>
-          <div class="incl"><strong>Dazu gehören:</strong>
-            <ul class="chk"><li>Arbeitsplätze und Oberflächen</li><li>Böden</li><li>Teeküche und Toiletten</li><li>Papierkörbe und Empfang</li></ul>
-          </div>
+          <p>Für Büros, Ateliers und Läden. Wir kommen, wenn es Sie nicht stört: frühmorgens, abends oder am Wochenende.</p>
+          <details class="more"><summary><span class="more-t">Was ist dabei?</span><span class="more-open">Mehr anzeigen</span><span class="more-close">Weniger anzeigen</span></summary><div class="more-body">
+            <div class="chk-groups"><div class="chk-group"><h4>Arbeitsplätze</h4><ul class="chk"><li>Schreibtische und Oberflächen reinigen (Unterlagen bleiben, wo sie sind)</li><li>Bildschirme, Tastaturen und Telefone abstauben</li><li>Papierkörbe leeren, Abfall und Recycling entsorgen</li><li>Böden saugen und feucht wischen</li></ul></div><div class="chk-group"><h4>Teeküche</h4><ul class="chk"><li>Arbeitsflächen und Spüle reinigen</li><li>Kaffeemaschine und Geräte aussen abwischen</li><li>Geschirr in die Spülmaschine räumen</li></ul></div><div class="chk-group"><h4>Toiletten</h4><ul class="chk"><li>WC, Lavabos und Spiegel reinigen</li><li>Seife, Papier und Handtücher auffüllen</li></ul></div><div class="chk-group"><h4>Empfang und Allgemeines</h4><ul class="chk"><li>Empfangstheke und Sitzbereich reinigen</li><li>Türgriffe, Lichtschalter und Glastüren abwischen</li><li>Eingang und Treppenhaus nach Absprache</li></ul></div></div>
+          </div></details>
           <a class="svc-cta" href="kontakt.html?leistung=B%C3%BCroreinigung#anfrage">Offerte anfragen <span aria-hidden="true">→</span></a>
+          <a class="svc-more" href="bueroreinigung-moehlin.html">Mehr zu: Büroreinigung</a>
         </div>
         <div class="media">
           <img src="bilder/buero.jpg" alt="Helles Grossraumbüro mit Schreibtischen und Blick ins Grüne; Reinigungswagen und Staubsauger stehen bereit" class="photo" width="1600" height="900">
@@ -99,17 +111,19 @@
       </article>
 
       <article class="service reveal" id="praxis">
-        <span class="no">03</span>
+        <header class="svc-head"><span class="no no-emo" aria-hidden="true">🩺</span><div class="svc-tt"><h2>Praxisreinigung</h2><p class="svc-say">Hygiene ohne Kompromisse.</p></div></header>
         <div>
-          <h2>Praxisreinigung</h2>
+          
           <p class="meta">Sorgfältig und hygienisch, ausserhalb Ihrer Sprechstunden</p>
+          <p class="svc-price">ab 55 Fr.<small>pro Stunde</small></p>
         </div>
         <div class="text">
-          <p>Für Arzt-, Zahnarzt- und Therapiepraxen. Wir reinigen gründlich und achten besonders auf Hygiene in Behandlungs- und Wartebereichen.</p>
-          <div class="incl"><strong>Dazu gehören:</strong>
-            <ul class="chk"><li>Empfang und Wartezimmer</li><li>Behandlungsräume</li><li>Türgriffe und Kontaktflächen</li><li>Toiletten und Böden</li></ul>
-          </div>
+          <p>Damit sich Ihre Patientinnen und Patienten wohlfühlen. In Arzt-, Zahnarzt- und Therapiepraxen achten wir besonders auf Hygiene.</p>
+          <details class="more"><summary><span class="more-t">Was ist dabei?</span><span class="more-open">Mehr anzeigen</span><span class="more-close">Weniger anzeigen</span></summary><div class="more-body">
+            <div class="chk-groups"><div class="chk-group"><h4>Empfang und Wartezimmer</h4><ul class="chk"><li>Empfangstheke, Stühle und Tische reinigen</li><li>Zeitschriften und Spielsachen ordnen</li><li>Böden saugen und feucht wischen</li></ul></div><div class="chk-group"><h4>Behandlungsräume</h4><ul class="chk"><li>Liegen, Ablagen und Lavabos reinigen</li><li>Böden hygienisch feucht aufnehmen</li></ul></div><div class="chk-group"><h4>Hygiene</h4><ul class="chk"><li>Türgriffe, Lichtschalter und Armlehnen desinfizieren</li><li>Kontaktflächen besonders gründlich reinigen</li></ul></div><div class="chk-group"><h4>Toiletten und Abfall</h4><ul class="chk"><li>WC, Lavabos und Spiegel reinigen, Material auffüllen</li><li>Abfall getrennt entsorgen (ohne medizinischen Sonderabfall)</li></ul></div></div>
+          </div></details>
           <a class="svc-cta" href="kontakt.html?leistung=Praxisreinigung#anfrage">Offerte anfragen <span aria-hidden="true">→</span></a>
+          <a class="svc-more" href="praxisreinigung-moehlin.html">Mehr zu: Praxisreinigung</a>
         </div>
         <div class="media">
           <img src="bilder/praxis.jpg" alt="Helle Therapiepraxis mit Behandlungsliege, Trainingsgeräten und Lavabo; Reinigungswagen und Mopp stehen bereit" class="photo" width="1600" height="900">
@@ -117,17 +131,22 @@
       </article>
 
       <article class="service reveal" id="end">
-        <span class="no">04</span>
+        <header class="svc-head"><span class="no no-emo" aria-hidden="true">🔑</span><div class="svc-tt"><h2>Endreinigung / Umzugsreinigung</h2><p class="svc-say">Abnahme garantiert. Versprochen.</p></div></header>
         <div>
-          <h2>Endreinigung / Umzugsreinigung</h2>
-          <p class="meta">Mit Abnahmegarantie – inkl. Entsorgung auf Wunsch</p>
+          
+          <p class="meta">Mit Abnahmegarantie, Entsorgung auf Wunsch</p>
+          <p class="svc-price">Fixpreis ab 550 Fr.</p>
+          <div class="promise"><span class="promise-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8 7.5 9.5 4.3-1.5 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Unser Versprechen</strong><p>Sie müssen sich um nichts kümmern. Wir reinigen so, dass Ihre Wohnung bei der Übergabe abgenommen wird. Die ganze Reinigung ist im Fixpreis inbegriffen, mit 100&nbsp;% Abnahmegarantie. Falls die Verwaltung an der Reinigung etwas bemängelt, kommen wir kostenlos nochmals vorbei.</p></div></div>
         </div>
         <div class="text">
-          <p>Sie kümmern sich um den Umzug, wir um die alte Wohnung, bereit für die Abgabe an die Verwaltung. Bemängelt die Verwaltung etwas, kommen wir nochmals vorbei und beheben es kostenlos. Auf Wunsch reinigen wir auch die neue Wohnung und entsorgen, was nicht mehr mitkommt.</p>
-          <div class="incl"><strong>Dazu gehören:</strong>
-            <ul class="chk"><li>Küche und Bad komplett</li><li>Fenster mit Rahmen und Storen</li><li>Einbauschränke innen</li><li>Böden und Wände abwischen</li><li>Balkon und Keller nach Absprache</li><li>Entsorgung auf Wunsch</li><li>Abnahmegarantie: Nachbesserung kostenlos</li></ul>
+          <div class="foto-offer"><div class="fo-h"><span aria-hidden="true">📸</span><strong>Fotos oder Video schicken, Fixpreis erhalten</strong></div><div class="fo-b"><p><b>Eine Besichtigung ist nicht nötig.</b> Schicken Sie uns einfach ein paar Fotos oder ein kurzes Video Ihrer Wohnung oder Ihres Hauses, vor allem von Küche und Bad. Wir machen Ihnen eine Offerte zum Fixpreis, kostenlos und unverbindlich.</p><div class="fo-btns"><a class="fo-wa" href="https://wa.me/41765576858?text=Gr%C3%BCezi%2C%20ich%20ziehe%20um%20und%20m%C3%B6chte%20eine%20Fixpreis-Offerte%20f%C3%BCr%20die%20Endreinigung.%20Ich%20schicke%20Ihnen%20Fotos%20oder%20ein%20Video%20der%20Wohnung." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Per WhatsApp</a><a class="fo-mail" href="mailto:info@gruendlich.ag?subject=Fotos%20oder%20Video%20f%C3%BCr%20Fixpreis-Offerte%20Endreinigung&amp;body=Gr%C3%BCezi%2C%20ich%20ziehe%20um%20und%20m%C3%B6chte%20eine%20Fixpreis-Offerte%20f%C3%BCr%20die%20Endreinigung.%20Ich%20schicke%20Ihnen%20Fotos%20oder%20ein%20Video%20der%20Wohnung."><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg>Per E-Mail</a></div></div></div>
+          <div class="ptab"><strong>Fixpreise nach Objektgrösse</strong>
+            <div class="pcards"><div class="pcard p-flat"><div class="pcard-h"><span class="pcard-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h1.5M13.5 7H15M9 11h1.5M13.5 11H15M9 15h1.5M13.5 15H15"/><path d="M10.5 21v-3h3v3"/></svg></span><span>Wohnung</span></div><ul><li><span>1 – 1½ Zimmer</span><b>550 – 650 Fr.</b></li><li><span>2 – 2½ Zimmer</span><b>650 – 750 Fr.</b></li><li><span>3 – 3½ Zimmer</span><b>750 – 900 Fr.</b></li><li><span>4 – 4½ Zimmer</span><b>900 – 1050 Fr.</b></li></ul></div><div class="pcard p-house"><div class="pcard-h"><span class="pcard-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5h4v5"/></svg></span><span>Einfamilienhaus</span></div><ul><li><span>3 – 3½ Zimmer</span><b>1100 – 1250 Fr.</b></li><li><span>4 – 4½ Zimmer</span><b>1300 – 1500 Fr.</b></li><li><span>5 – 5½ Zimmer</span><b>1700 – 1900 Fr.</b></li><li><span>6 – 6½ Zimmer</span><b>1900 – 2150 Fr.</b></li></ul></div></div>
           </div>
+          <div class="foto-offer preis-fak"><div class="fo-h"><span aria-hidden="true">💡</span><strong>So berechnen wir Ihren Fixpreis</strong></div><div class="fo-b"><p>Jede Wohnung ist anders. Darum schauen wir auf:</p><ul><li><span aria-hidden="true">🚪</span>Anzahl Zimmer</li><li><span aria-hidden="true">📐</span>Gesamtfläche</li><li><span aria-hidden="true">🛁</span>Anzahl Bäder und WCs</li><li><span aria-hidden="true">🪟</span>Anzahl Fenster und Storen</li><li><span aria-hidden="true">🧽</span>Verschmutzungsgrad</li></ul><p class="pf-end">Danach steht Ihr Preis fest, ohne Überraschungen.</p></div></div>
+          <div class="foto-offer preis-fak extra-w"><div class="fo-h"><span aria-hidden="true">🛠️</span><strong>Auf Wunsch machen wir auch</strong></div><div class="fo-b"><ul><li><span aria-hidden="true">🔨</span>Löcher in der Wand ausbessern</li><li><span aria-hidden="true">🎨</span>Wände streichen</li><li><span aria-hidden="true">🚚</span>Entsorgung von allem, was nicht mehr mitkommt</li></ul><p class="pf-end">Gegen Aufpreis. Den Betrag sehen Sie vorher in Ihrer Offerte.</p></div></div>
           <a class="svc-cta" href="kontakt.html?leistung=Endreinigung%20/%20Umzugsreinigung#anfrage">Offerte anfragen <span aria-hidden="true">→</span></a>
+          <a class="svc-more" href="umzugsreinigung-moehlin.html">Mehr zu: Umzugsreinigung</a>
         </div>
         <div class="media">
           <img src="bilder/endreinigung.jpg" alt="Leere Küche mit offenen Schränken, Backofen, Kühlschrank und Geschirrspüler, bereit für die Endreinigung; Putzmittel stehen bereit" class="photo" width="1600" height="900">
@@ -135,17 +154,20 @@
       </article>
 
       <article class="service reveal" id="senioren">
-        <span class="no">05</span>
+        <header class="svc-head"><span class="no no-emo" aria-hidden="true">🫶</span><div class="svc-tt"><h2>Unterstützung im Alltag für ältere Personen</h2><p class="svc-say">Auf uns können Sie sich verlassen.</p></div></header>
         <div>
-          <h2>Unterstützung im Alltag für ältere Personen</h2>
-          <p class="meta">Ausgebildet in der Betreuung, mit Geduld und Herz</p>
+          
+          <p class="meta">Ausgebildet in der Betreuung, mit langjähriger Erfahrung und Herz</p>
+          <p class="svc-price">ab 50 Fr.<small>pro Stunde</small></p>
         </div>
         <div class="text">
-          <p>Manchmal braucht es mehr als eine saubere Wohnung. Wir begleiten ältere Menschen im Alltag, mit Geduld und Zeit. Auch Angehörige können uns gerne anfragen.</p>
-          <div class="incl"><strong>Zum Beispiel:</strong>
-            <ul class="chk"><li>Einkaufen</li><li>Begleitung zu Arzt- und anderen Terminen</li><li>Kleine Erledigungen</li><li>Hilfe im Haushalt</li></ul>
-          </div>
+          <p>Manchmal braucht es mehr als eine saubere Wohnung: jemanden, der mitkommt, mithilft und zuhört. Wir begleiten ältere Menschen im Alltag und nehmen uns die Zeit, die es braucht. Angehörige dürfen sich ebenfalls gerne melden.</p>
+          <div class="same"><span aria-hidden="true">🤝</span><p><b>Eine feste Person für Sie.</b> So entsteht Vertrauen, und man muss sich nicht jedes Mal an ein neues Gesicht gewöhnen.</p></div>
+          <details class="more"><summary><span class="more-t">Wobei wir helfen</span><span class="more-open">Mehr anzeigen</span><span class="more-close">Weniger anzeigen</span></summary><div class="more-body">
+            <div class="chk-groups"><div class="chk-group"><h4>Im Alltag</h4><ul class="chk"><li>Einkaufen und Besorgungen</li><li>Post und kleine Erledigungen</li><li>Hilfe im Haushalt und bei der Wäsche</li></ul></div><div class="chk-group"><h4>Unterwegs</h4><ul class="chk"><li>Begleitung zu Arzt, Coiffeur und anderen Terminen</li><li>Gemeinsame Spaziergänge</li></ul></div><div class="chk-group"><h4>Für das Herz</h4><ul class="chk"><li>Zeit für Gespräche und Gesellschaft</li><li>Auf Wunsch Kontakt mit Angehörigen halten</li></ul></div></div>
+          </div></details>
           <a class="svc-cta" href="kontakt.html?leistung=Unterst%C3%BCtzung%20im%20Alltag%20f%C3%BCr%20%C3%A4ltere%20Personen#anfrage">Anfrage stellen <span aria-hidden="true">→</span></a>
+          <a class="svc-more" href="alltagshilfe-senioren-moehlin.html">Mehr zu: Alltagshilfe für Senioren</a>
         </div>
         <div class="media">
           <img src="bilder/senioren.jpg" alt="Hauseingang einer älteren Person mit Rollator, Gehstock, Einkaufskorb und Notizzettel mit Terminen" class="photo" width="1600" height="900">
@@ -162,7 +184,12 @@
       <p class="closing-sub">Wir beraten Sie gerne und machen Ihnen eine kostenlose Offerte.</p>
       <div class="closing-row">
         <a href="kontakt.html" class="btn">Anfrage schreiben <span aria-hidden="true">→</span></a>
-        <a href="tel:+41765576858" class="big-phone">+41 76 557 68 58</a>
+        <div class="closing-contact">
+          <a href="tel:+41765576858" class="big-phone cc cc-phone"><span class="cc-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.3 4-1.9 1.3a12 12 0 0 0 6.6 6.6l1.3-1.9 4 1.3v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg></span>+41 76 557 68 58</a>
+          <a href="mailto:info@gruendlich.ag" class="closing-mail cc cc-mail"><span class="cc-i" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg></span>info@gruendlich.ag</a>
+          <span class="closing-hours cc cc-hours"><span class="cc-i" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>Mo bis Fr, 8 bis 17 Uhr</span>
+          <span class="closing-note">Am Wochenende für dringende Fälle erreichbar</span>
+        </div>
       </div>
     </div>
   </section>
@@ -178,10 +205,11 @@
       <a href="impressum.html">Impressum</a>
     </div>
   </div>
+  <nav class="wrap footer-svc" aria-label="Leistungen"><a href="haushaltsreinigung-moehlin.html">Haushaltsreinigung</a><a href="bueroreinigung-moehlin.html">Büroreinigung</a><a href="praxisreinigung-moehlin.html">Praxisreinigung</a><a href="umzugsreinigung-moehlin.html">Umzugsreinigung</a><a href="alltagshilfe-senioren-moehlin.html">Alltagshilfe</a><a href="reinigung-fricktal-basel.html">Reinigung Fricktal und Basel</a></nav>
 </footer>
 
 <a class="wa-float" href="https://wa.me/41765576858?text=Gr%C3%BCezi%2C%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Reinigung%20und%20h%C3%A4tte%20gerne%20eine%20Offerte." target="_blank" rel="noopener" aria-label="Per WhatsApp anfragen"><svg><use href="#i-wa"/></svg></a>
 
-<script src="script.js"></script>
+<script src="script.js?v=20261227"></script>
 </body>
 </html>

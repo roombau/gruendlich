@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261227">
   <script>try{document.documentElement.classList.add(sessionStorage.getItem("gl-seen")?"no-loader":"loading")}catch(e){document.documentElement.classList.add("no-loader")}</script>
 </head>
 <body>
@@ -35,11 +35,10 @@
     <button class="nav-toggle" aria-expanded="false">Menü</button>
     <ul class="nav-links">
       <li><a href="index.html">Start</a></li>
-      <li><a href="leistungen.html">Leistungen</a></li>
-      <li><a href="index.html#ueber-mich">Über mich</a></li>
+      <li class="has-sub"><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-leistungen">Leistungen</button><ul class="sub" id="sub-leistungen"><li><a href="haushaltsreinigung-moehlin.html"><span aria-hidden="true">🏡</span>Haushaltsreinigung</a></li><li><a href="bueroreinigung-moehlin.html"><span aria-hidden="true">🏢</span>Büroreinigung</a></li><li><a href="praxisreinigung-moehlin.html"><span aria-hidden="true">🩺</span>Praxisreinigung</a></li><li><a href="umzugsreinigung-moehlin.html"><span aria-hidden="true">🔑</span>Umzugsreinigung</a></li><li><a href="alltagshilfe-senioren-moehlin.html"><span aria-hidden="true">🫶</span>Alltagshilfe für Senioren</a></li></ul></li>
+      <li><a href="ueber-mich.html">Über mich</a></li>
       <li><a href="fragen.html">Häufige Fragen</a></li>
       <li><a href="kontakt.html">Kontakt</a></li>
-      <li><a href="impressum.html" aria-current="page">Impressum</a></li>
     </ul>
   </div>
 </header>
@@ -74,10 +73,11 @@
       <a href="impressum.html">Impressum</a>
     </div>
   </div>
+  <nav class="wrap footer-svc" aria-label="Leistungen"><a href="haushaltsreinigung-moehlin.html">Haushaltsreinigung</a><a href="bueroreinigung-moehlin.html">Büroreinigung</a><a href="praxisreinigung-moehlin.html">Praxisreinigung</a><a href="umzugsreinigung-moehlin.html">Umzugsreinigung</a><a href="alltagshilfe-senioren-moehlin.html">Alltagshilfe</a><a href="reinigung-fricktal-basel.html">Reinigung Fricktal und Basel</a></nav>
 </footer>
 
 <a class="wa-float" href="https://wa.me/41765576858?text=Gr%C3%BCezi%2C%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Reinigung%20und%20h%C3%A4tte%20gerne%20eine%20Offerte." target="_blank" rel="noopener" aria-label="Per WhatsApp anfragen"><svg><use href="#i-wa"/></svg></a>
 
-<script src="script.js"></script>
+<script src="script.js?v=20261227"></script>
 </body>
 </html>
