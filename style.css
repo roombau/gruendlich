@@ -1659,3 +1659,8 @@ form .form-reply,.form-reply{color:var(--accent-text)!important;font-weight:600!
   .v2 .was-sec .sc-price small{display:block;font-size:11.5px}
   .v2 .was-sec .sc-arrow{right:13px;font-size:1.05rem}
 }
+
+/* Titel über den Vertrauenspunkten */
+.tiles-h{margin:0 0 clamp(16px,2.2vw,28px);text-align:center;font-family:Poppins,sans-serif;font-weight:600;font-size:clamp(1.45rem,2.6vw,2.15rem);line-height:1.25;letter-spacing:-.02em;color:#14201a}
+.tiles-h span{color:var(--accent);white-space:nowrap}
+.hero-tag{text-wrap:balance}
