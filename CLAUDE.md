@@ -64,7 +64,8 @@ Weiterhin: nur nach ausdrücklichem Ja online stellen.
 - Leistungstexte und Preise stehen auf `leistungen.html` und auf der Einzelseite: immer beide ändern, dazu `fragen.html` und die Kacheln auf `index.html`.
 - «in Möhlin» nicht in sichtbare Titel (Wunsch Selvihan), nur in `<title>` für Google. Oben im Text «in Möhlin und Umgebung (alle Orte ansehen)» mit aufklappbarer Liste der 45 Orte. Keine eigenen Seiten pro Dorf (Spam-Gefahr bei Google).
 - Menü «Leistungen» klappt auf (fünf Leistungen, ohne «Alle Leistungen»), Code am Ende von `script.js`.
-- Preise: Haushalt 45/50/55 Fr. (wöchentlich und häufiger / alle 2 Wochen / monatlich), Büro ab 50, Praxis ab 55, Unterstützung ab 50 Fr. pro Stunde, Umzug Fixpreis ab 550 Fr. mit Preislisten für Wohnung und Einfamilienhaus.
+- Preise ohne «ab» (Wunsch Selvihan 28. Dez. 2026, «ab» ist nicht transparent): Haushalt 45/50/55 Fr. (wöchentlich und häufiger / alle 2 Wochen / monatlich; kurz «45 – 55 Fr.»), Büro 50, Praxis 55, Unterstützung 50 Fr. pro Stunde, Umzug Fixpreis 550 – 2150 Fr. mit Preislisten für Wohnung und Einfamilienhaus.
+- Neues Design der Leistungsseiten (Preiszettel, Rechner, eigene Preisliste) am 28. Dez. 2026 ausprobiert und verworfen: «Alles ist gut, so wie es online ist.»
 - Umzug «Auf Wunsch machen wir auch»: Löcher ausbessern, Wände streichen, Entsorgung, gegen Aufpreis. Selvihan klärt mit der AXA, ob Streichen und Löcher versichert sind.
 - Fotos/Video statt Besichtigung nur bei der Umzugsreinigung. Bei Haushalt, Büro, Praxis und Unterstützung zuerst persönlich kennenlernen (Vertrauen auf beiden Seiten, danach genauer Preis).
 - Startseite: «So einfach geht's» entfernt. Vertrauenspunkte am Handy: eine weisse Fläche, zwei nebeneinander, Emoji links, feine Linien (farbige und grosse Kacheln waren zu übertrieben). «Was wir machen» bewusst klein. Hinweise unter den Knöpfen hellgrün (gelb war zu übertrieben).
