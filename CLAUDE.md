@@ -69,6 +69,7 @@ Weiterhin: nur nach ausdrücklichem Ja online stellen.
 - Neues Design der Leistungsseiten (Preiszettel, Rechner, eigene Preisliste) am 28. Dez. 2026 ausprobiert und verworfen: «Alles ist gut, so wie es online ist.»
 - Kürzere Leistungstexte (Satz zur Qualität, herzlicheres Kennenlernen) gibt es nur in der Vorschau, NICHT freigegeben (29. Dez. 2026). Online gelten die bisherigen Texte.
 - «Über mich»: unter dem Namen «Gründerin von Selvihan Cinardere-gruendlich.» («gruendlich.» in Logofarben), damit niemand an eine AG denkt (Wunsch Selvihan 29. Dez. 2026).
+- Datenschutztext im Impressum am 1. Jan. 2027 ergänzt (Web3Forms/Indien speichert Anfragen, Standard 3 Jahre; Google Fonts, Hostinger, Metanet, WhatsApp). Bei neuem Dienst oder eigenen Schriften den Text anpassen.
 - Umzug «Auf Wunsch machen wir auch»: Löcher ausbessern, Wände streichen, Entsorgung, gegen Aufpreis. Selvihan klärt mit der AXA, ob Streichen und Löcher versichert sind.
 - Fotos/Video statt Besichtigung nur bei der Umzugsreinigung. Bei Haushalt, Büro, Praxis und Unterstützung zuerst persönlich kennenlernen (Vertrauen auf beiden Seiten, danach genauer Preis).
 - Startseite: «So einfach geht's» entfernt. Vertrauenspunkte am Handy: eine weisse Fläche, zwei nebeneinander, Emoji links, feine Linien (farbige und grosse Kacheln waren zu übertrieben). «Was wir machen» bewusst klein. Hinweise unter den Knöpfen hellgrün (gelb war zu übertrieben).
